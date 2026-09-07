@@ -21,7 +21,7 @@
 <meta name="application-name" content="Halifax">
 <meta name="format-detection" content="telephone=no">
 
-<title>Halifax Trade Engine v24.4 Entry Confirmation + Options + Lead/Lag</title>
+<title>Halifax Trade Engine v24.9.1 Stable Data Gateway + Bull/Bear Screener</title>
 
 <style>
 :root{
@@ -1274,7 +1274,7 @@ body{padding:10px;background:radial-gradient(circle at 72% -20%,rgba(11,66,112,.
 @media(max-width:520px){.crypto24-panel{margin:6px 5px 8px}.crypto24-card{padding:9px 10px;min-height:78px}.crypto24-price{font-size:17px}.crypto24-name{font-size:7.5px}}
 
 .mock-command{padding:0 10px 10px}.mock-command-grid{display:grid;grid-template-columns:minmax(170px,1.05fr) minmax(280px,1.6fr) minmax(145px,.75fr) minmax(145px,.75fr) minmax(180px,.95fr) minmax(190px,1fr) minmax(150px,.8fr);gap:12px;align-items:end;margin-top:8px}.mock-command .field{margin:0}.mock-command .field label{font-size:9px;margin-bottom:6px;color:#c9d3de}.mock-command input,.mock-command select{height:38px;background:#07182a;border-color:#1d405f;border-radius:5px;font-size:13px}.mock-command .style-buttons{height:38px;gap:0}.mock-command .style-btn{height:38px;border-radius:0;background:#07182a;border-color:#1d405f}.mock-command .style-btn:first-child{border-radius:5px 0 0 5px}.mock-command .style-btn:last-child{border-radius:0 5px 5px 0}.mock-command .mode-scalp,.mock-command .mode-custom{display:none}.mock-command .style-btn.active{background:#f58a18;color:white;border-color:#f58a18;box-shadow:none}.mock-command .btn-analyze{height:48px;min-height:48px;border-radius:5px;background:#f58a18!important;border-color:#ffa13b!important;color:#fff;font-size:14px;box-shadow:none}.mock-command .analyze-kicker{display:none}.mock-command .analyze-text{font-size:14px}.mock-util{height:38px;border:1px solid #1d405f;border-radius:5px;background:#07182a;color:#dce5ee;font-size:10.5px;font-weight:700;cursor:pointer;padding:0 10px}.mock-util:hover{border-color:#3e739e;background:#0a2036}
-.mock-decision{padding:0}.mock-decision-grid{display:grid;grid-template-columns:1.12fr .82fr 1.42fr 1.88fr 1.42fr;min-height:174px}.mock-dcell{padding:14px 16px;border-right:1px solid #19344f;display:flex;flex-direction:column;justify-content:center}.mock-dcell:last-child{border-right:0}.mock-ticker{font-size:31px;font-weight:950;line-height:1}.mock-company{font-size:12px;font-weight:750;margin-top:8px}.mock-meta{font-size:10.5px;color:#c3ccd6;margin-top:7px;line-height:1.6}.mock-current-label,.mock-small-label{font-size:9.5px;text-transform:uppercase;color:#b6c3d1;font-weight:850;letter-spacing:.25px}.mock-current-price{font-size:36px;font-weight:950;line-height:1.05;margin-top:8px}.mock-current-move{font-size:14px;font-weight:900;margin-top:10px}.mock-current-time{font-size:10px;color:#aab7c5;margin-top:12px}.mock-call{text-align:center}.mock-call-title{font-size:11px;text-transform:uppercase;color:#c2ccd7;font-weight:850;letter-spacing:.45px}.mock-direction{font-size:46px;line-height:1;font-weight:950;margin-top:10px}.mock-scorepair{display:grid;grid-template-columns:1fr 1fr;margin-top:13px}.mock-scorepair>div:first-child{border-right:1px solid #1f3a54}.mock-scorepair .label{font-size:9.5px;color:#b6c3d1;text-transform:uppercase}.mock-scorepair .value{font-size:24px;font-weight:950;margin-top:5px}.mock-levels{display:grid;grid-template-columns:repeat(4,1fr);gap:0}.mock-level{padding:6px 9px;text-align:center;border-right:1px solid #1f3a54}.mock-level:last-child{border-right:0}.mock-level .l{font-size:9px;text-transform:uppercase;color:#b8c3cf;font-weight:800}.mock-level .v{font-size:15px;font-weight:900;margin-top:8px;white-space:nowrap}.mock-level-bottom{display:grid;grid-template-columns:1fr 1fr;margin-top:12px;padding-top:12px;border-top:1px solid #1f3a54;text-align:center}.mock-level-bottom>div:first-child{border-right:1px solid #1f3a54}.mock-level-bottom .v{font-size:18px;font-weight:850;margin-top:7px}.mock-factor-title{font-size:10px;text-transform:uppercase;color:#dce5ee;font-weight:900}.mock-factor-list{list-style:none;margin:10px 0 0;padding:0;font-size:10.5px;color:#ced7e0;line-height:1.65}.mock-factor-list li{position:relative;padding-left:13px}.mock-factor-list li:before{content:"•";position:absolute;left:0;color:#46d55a}.mock-full-btn{margin-top:8px;align-self:flex-start;background:#07182a;border:1px solid #1d405f;color:#dfe7ef;border-radius:4px;padding:7px 11px;font-size:10px;cursor:pointer}
+.mock-decision{padding:0}.mock-decision-grid{display:grid;grid-template-columns:1.12fr .82fr 1.42fr 1.88fr 1.42fr;min-height:174px}.mock-dcell{padding:14px 16px;border-right:1px solid #19344f;display:flex;flex-direction:column;justify-content:center}.mock-dcell:last-child{border-right:0}.mock-ticker{font-size:31px;font-weight:950;line-height:1}.mock-company{font-size:12px;font-weight:750;margin-top:8px}.mock-meta{font-size:10.5px;color:#c3ccd6;margin-top:7px;line-height:1.6}.mock-current-label,.mock-small-label{font-size:9.5px;text-transform:uppercase;color:#b6c3d1;font-weight:850;letter-spacing:.25px}.mock-current-price{font-size:36px;font-weight:950;line-height:1.05;margin-top:8px}.mock-current-move{font-size:14px;font-weight:900;margin-top:10px}.mock-current-time{font-size:10px;color:#aab7c5;margin-top:12px}.mock-call{text-align:center}.mock-call-title{font-size:11px;text-transform:uppercase;color:#c2ccd7;font-weight:850;letter-spacing:.45px}.mock-direction{font-size:46px;line-height:1;font-weight:950;margin-top:10px}.mock-scorepair{display:grid;grid-template-columns:1fr 1fr;margin-top:13px}.mock-scorepair>div:first-child{border-right:1px solid #1f3a54}.mock-scorepair .label{font-size:9.5px;color:#b6c3d1;text-transform:uppercase}.mock-scorepair .value{font-size:24px;font-weight:950;margin-top:5px}.mock-levels{display:grid;grid-template-columns:repeat(5,1fr);gap:0}.mock-level{padding:6px 9px;text-align:center;border-right:1px solid #1f3a54}.mock-level:last-child{border-right:0}.mock-level .l{font-size:9px;text-transform:uppercase;color:#b8c3cf;font-weight:800}.mock-level .v{font-size:15px;font-weight:900;margin-top:8px;white-space:nowrap}.mock-level-bottom{display:grid;grid-template-columns:1fr 1fr;margin-top:12px;padding-top:12px;border-top:1px solid #1f3a54;text-align:center}.mock-level-bottom>div:first-child{border-right:1px solid #1f3a54}.mock-level-bottom .v{font-size:18px;font-weight:850;margin-top:7px}.mock-factor-title{font-size:10px;text-transform:uppercase;color:#dce5ee;font-weight:900}.mock-factor-list{list-style:none;margin:10px 0 0;padding:0;font-size:10.5px;color:#ced7e0;line-height:1.65}.mock-factor-list li{position:relative;padding-left:13px}.mock-factor-list li:before{content:"•";position:absolute;left:0;color:#46d55a}.mock-full-btn{margin-top:8px;align-self:flex-start;background:#07182a;border:1px solid #1d405f;color:#dfe7ef;border-radius:4px;padding:7px 11px;font-size:10px;cursor:pointer}
 .mock-guidance{display:grid;grid-template-columns:1.2fr 1.1fr 1.55fr .85fr 1.35fr;min-height:140px}.mock-gcell{padding:12px 14px;border-right:1px solid #19344f}.mock-gcell:last-child{border-right:0}.mock-gtitle{font-size:10px;text-transform:uppercase;color:#dce4ec;font-weight:900;margin-bottom:8px}.mock-guidance-core{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center}.mock-big-gauge{text-align:center}.mock-arc{width:110px;height:56px;border-radius:110px 110px 0 0;border:8px solid #273b4f;border-bottom:0;margin:auto;position:relative;overflow:hidden}.mock-arc:after{content:"";position:absolute;left:-8px;top:-8px;width:110px;height:56px;border-radius:110px 110px 0 0;border:8px solid var(--arc,#48d45d);border-bottom:0;clip-path:polygon(0 0,70% 0,70% 100%,0 100%)}.mock-guide-score{font-size:23px;font-weight:950;margin-top:-15px}.mock-guide-bias{font-size:12px;font-weight:900;margin-top:3px}.mock-guide-list{display:grid;gap:6px;font-size:10.5px}.mock-guide-row{display:flex;justify-content:space-between;gap:10px}.mock-guide-row span:last-child{font-weight:800}.mock-events{display:grid;gap:5px}.mock-event{display:grid;grid-template-columns:48px 60px 1fr 60px;gap:6px;align-items:center;font-size:9.5px;color:#d2d9e1}.mock-risk-badge{font-size:9px;text-align:center;border:1px solid currentColor;border-radius:3px;padding:2px 4px;font-weight:850}.mock-event-risk{text-align:center;padding-top:10px}.mock-event-risk .big{font-size:23px;font-weight:950}.mock-event-risk .small{font-size:10px;color:#bdc8d3;line-height:1.5;margin-top:12px}.mock-shield{font-size:34px;margin-top:7px}.mock-macro-summary{font-size:10.5px;line-height:1.55;color:#d0d9e2}.mock-calendar-btn{margin-top:10px;background:#07182a;border:1px solid #1d405f;color:#dfe7ef;border-radius:4px;padding:7px 10px;font-size:10px;cursor:pointer}
 .mock-lower{display:grid;grid-template-columns:1.65fr .9fr 1.12fr 1.42fr;gap:10px}.mock-lower-card{border:1px solid #1c3854;border-radius:7px;background:#061322;overflow:hidden;min-height:252px}.mock-lower-title{height:34px;border-bottom:1px solid #16344f;display:flex;align-items:center;padding:0 10px;font-size:10px;font-weight:900;text-transform:uppercase;color:#e6edf5}.mock-chart-wrap{height:275px;background:#04111f}.mock-chart-wrap .chart-card{border:0!important;border-radius:0!important;margin:0!important;padding:0!important;height:100%;background:#04111f!important}.mock-chart-wrap #chart{height:100%!important;min-height:275px}.mock-tech-list,.mock-metric-list{padding:7px 12px}.mock-tech-row,.mock-metric-row{display:grid;grid-template-columns:1fr auto auto;gap:10px;padding:8px 0;border-bottom:1px solid #12304a;font-size:10px}.mock-tech-row:last-child,.mock-metric-row:last-child{border-bottom:0}.mock-break{padding:7px 12px}.mock-break-row{display:grid;grid-template-columns:105px 1fr 58px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #12304a;font-size:10px}.mock-bar{height:5px;border-radius:4px;background:#0e2940;overflow:hidden}.mock-bar>span{display:block;height:100%;background:#55c847;border-radius:4px}.mock-break-total{display:flex;justify-content:space-between;padding-top:12px;font-size:12px;font-weight:900}.mock-right-stack{display:grid;grid-template-rows:1fr 1.2fr;gap:10px}.mock-sector-list{padding:8px 12px}.mock-sector-row{display:grid;grid-template-columns:1fr 70px 65px;gap:8px;padding:5px 0;font-size:9.8px}.mock-keymetrics{padding:4px 12px}.mock-krow{display:grid;grid-template-columns:1.2fr 1fr;gap:8px;padding:4px 0;font-size:9.8px}
 .mock-research-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:9px}.mock-research{border:1px solid #1c3854;border-radius:6px;background:#061322;min-width:0}.mock-research>summary{list-style:none;cursor:pointer;padding:12px 14px;min-height:70px;position:relative}.mock-research>summary::-webkit-details-marker{display:none}.mock-research>summary:after{content:"+";position:absolute;right:14px;top:13px;font-size:26px;font-weight:200;color:#e2eaf2}.mock-research[open]>summary:after{content:"−"}.mock-rtitle{font-size:10.5px;font-weight:900;color:#edf2f7;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:30px}.mock-rstatus{font-size:11px;font-weight:850;margin-top:9px}.mock-research-body{border-top:1px solid #173650;padding:10px}.mock-research-body>.card,.mock-research-body>details{margin:8px 0!important}.mock-footer{display:flex;justify-content:space-between;align-items:center;padding:1px 8px 6px;font-size:9.5px;color:#9baaba}.mock-live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#35cf57;margin-right:6px}
@@ -1464,6 +1464,14 @@ body{padding:10px;background:radial-gradient(circle at 72% -20%,rgba(11,66,112,.
 .hx-consolidated-market .market-tape24{margin:5px 10px 8px}.hx-consolidated-market .market-tape24-head{height:28px}.hx-tape-crypto{box-shadow:inset 0 2px 0 rgba(244,182,63,.45)}.hx-tape-equity{box-shadow:inset 0 2px 0 rgba(74,163,223,.38)}.hx-tape-future{box-shadow:inset 0 2px 0 rgba(142,167,255,.38)}.hx-tape-index{box-shadow:inset 0 2px 0 rgba(241,200,97,.42)}
 .hx-env-strip{margin:0 10px;border:1px solid #1b3b58;border-radius:7px;background:#061522;display:grid;grid-template-columns:1.15fr 1.55fr repeat(5,minmax(100px,1fr));overflow:hidden}.hx-env-title,.hx-env-metric{min-height:74px;padding:9px 11px;border-right:1px solid #19344f;display:flex;flex-direction:column;justify-content:center}.hx-env-title span{font-size:11px;font-weight:950;color:#e9f0f6;text-transform:uppercase;letter-spacing:.06em}.hx-env-title small{font-size:8px;color:#708aa2;margin-top:4px}.hx-env-k{font-size:8.5px;color:#7690a8;text-transform:uppercase;font-weight:900;letter-spacing:.05em}.hx-env-metric b{font-size:13px;margin-top:6px}.hx-env-primary{position:relative;padding-right:78px}.hx-env-primary-row{display:flex;align-items:baseline;gap:9px;margin-top:4px}.hx-env-primary-row b{font-size:15px;margin:0}.hx-env-primary-row strong{font-size:19px}.hx-env-note{font-size:8.5px;font-weight:900;margin-top:4px}.hx-env-gauge{position:absolute;right:10px;bottom:15px;transform:scale(.78);transform-origin:right bottom}.hx-env-strip>*:last-child{border-right:0}
 .hx-active-panel{padding:8px 0 0}.hx-active-status{font-size:9px;color:#8ea8c0}.hx-active-table-wrap{overflow:auto;border-top:1px solid #173650;margin-top:6px}.hx-active-table{min-width:880px}.hx-active-table th{font-size:8.5px;background:#071827;color:#7fa5c4;padding:7px 10px}.hx-active-table td{padding:8px 10px;font-size:10.5px}.hx-active-row{cursor:pointer}.hx-active-row:hover td{background:#0a2033}.hx-active-symbol{font-weight:950;color:#edf6ff}.hx-active-subrow{font-size:8px;color:#67849e;margin-top:2px}.hx-session-chip{display:inline-flex;border:1px solid #294966;border-radius:999px;padding:2px 6px;font-size:8px;font-weight:900}.hx-bidask{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:9px}.hx-relvol-hot{color:#4ade80;font-weight:900}.hx-relvol-low{color:#facc15}.hx-data-unavailable{color:#6e879d}
+.hx-plan-row td{background:#061521!important;padding:6px 10px 9px!important;border-top:0!important}
+.hx-watch-plan{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:8.5px;color:#9bb3c7;line-height:1.35}
+.hx-plan-rank{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:20px;border:1px solid #31546e;border-radius:999px;background:#0a2032;color:#d9ecfb;font-weight:950;padding:0 6px}
+.hx-bias-chip{display:inline-flex;align-items:center;border:1px solid #31546e;border-radius:999px;padding:3px 7px;font-size:8px;font-weight:950;letter-spacing:.04em;white-space:nowrap}
+.hx-bias-chip.long{color:#4ade80;border-color:#1f7a4a;background:#09251a}.hx-bias-chip.short{color:#fb7185;border-color:#8b3040;background:#2a0e15}.hx-bias-chip.wait{color:#facc15;border-color:#7a671f;background:#272006}
+.hx-plan-item{display:inline-flex;gap:3px;align-items:baseline;white-space:nowrap}.hx-plan-k{color:#6f8da6;text-transform:uppercase;font-size:7.5px;font-weight:900}.hx-plan-v{color:#e7f2fa;font-weight:850}
+.hx-plan-note{color:#6f8da6;font-size:7.5px;margin-left:auto;white-space:nowrap}
+@media(max-width:720px){.hx-plan-note{width:100%;margin-left:31px}.hx-watch-plan{gap:5px}.hx-plan-row td{padding-left:8px!important;padding-right:8px!important}}
 /* No more + / − disclosure icons. Use subtle chevrons; research categories are accessed from the wheel. */
 .compact-details>summary::after,.mock-research>summary:after,.trade-plan-dock>summary:after,.trade-plan-sub>summary:after{content:'⌄'!important;font-size:14px!important;color:#7191aa!important;font-weight:800!important;text-shadow:none!important}.compact-details[open]>summary::after,.mock-research[open]>summary:after,.trade-plan-dock[open]>summary:after,.trade-plan-sub[open]>summary:after{content:'⌃'!important}
 .hx-wheel-section{padding:10px 12px 12px}.hx-wheel-copy{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}.hx-wheel-sub{font-size:9.5px;color:#8099af;padding:0 3px 2px}.hx-wheel-layout{display:grid;grid-template-columns:390px minmax(0,1fr);gap:18px;align-items:center;margin-top:8px}.hx-wheel{width:360px;height:360px;border-radius:50%;position:relative;margin:auto;background:radial-gradient(circle at center,#0a243b 0 24%,#071725 25% 47%,#102c45 48% 49%,#06121e 50% 100%);border:1px solid #2b5272;box-shadow:inset 0 0 35px rgba(33,111,170,.18),0 14px 30px rgba(0,0,0,.26)}.hx-wheel:before,.hx-wheel:after{content:'';position:absolute;inset:14px;border-radius:50%;border:1px solid rgba(85,153,203,.15);pointer-events:none}.hx-wheel:after{inset:92px;border-color:#2d5777}.hx-wheel-btn{position:absolute;width:88px;height:58px;border:1px solid #315a78;border-radius:9px;background:linear-gradient(180deg,#0c2a42,#07192a);color:#eaf4fd;padding:5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;z-index:2}.hx-wheel-btn span{font-size:9.5px;font-weight:950;letter-spacing:.04em}.hx-wheel-btn small{font-size:7.5px;color:#83a0b8}.hx-wheel-btn:hover,.hx-wheel-btn.active{border-color:#59b6f2;background:linear-gradient(180deg,#114066,#092540);box-shadow:0 0 18px rgba(65,160,224,.22)}.hx-wheel-b1{left:136px;top:14px}.hx-wheel-b2{right:37px;top:60px}.hx-wheel-b3{right:9px;top:151px}.hx-wheel-b4{right:40px;bottom:54px}.hx-wheel-b5{left:136px;bottom:11px}.hx-wheel-b6{left:38px;bottom:54px}.hx-wheel-b7{left:9px;top:151px}.hx-wheel-b8{left:38px;top:60px}.hx-wheel-center{position:absolute;left:50%;top:50%;width:104px;height:104px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid #43799d;background:radial-gradient(circle at 35% 30%,#16466a,#081827 68%);color:#eef8ff;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:4;box-shadow:0 0 30px rgba(56,149,213,.20)}.hx-wheel-center strong{font-size:36px;font-style:italic}.hx-wheel-center small{font-size:7px;letter-spacing:.15em;color:#89abc4}.hx-wheel-drawer{min-height:250px;border:1px solid #1d3d59;border-radius:7px;background:#06131f;overflow:hidden}.hx-wheel-drawer-head{height:38px;display:flex;align-items:center;justify-content:space-between;padding:0 10px;border-bottom:1px solid #1b3b58;background:#081a2a;font-size:10px;font-weight:950;text-transform:uppercase;color:#e9f2f9}.hx-wheel-close{width:29px;height:27px;padding:0;border:1px solid #31516c;background:#0a2134;color:#a9bfd2;font-size:17px;border-radius:4px}.hx-wheel-drawer-body{padding:10px}.hx-wheel-pane{display:none!important;border:0!important;background:transparent!important;margin:0!important}.hx-wheel-pane[open]{display:block!important}.hx-wheel-pane>summary{display:none!important}.hx-wheel-pane .mock-research-body{border:0!important;padding:2px!important}.hx-menu-quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-bottom:10px}.hx-menu-quick>div{border:1px solid #1c3b56;border-radius:5px;background:#071927;padding:8px}.hx-menu-quick span{display:block;font-size:8px;color:#718ca4;text-transform:uppercase;font-weight:900}.hx-menu-quick b{display:block;font-size:13px;margin-top:4px}.mock-research-grid{display:none!important}
@@ -1560,7 +1568,7 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
 .hx23-score-ring{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;border:6px solid #24404f;position:relative;font-size:24px;font-weight:950;color:#fff}
 .hx23-score-ring:before{content:"";position:absolute;inset:-6px;border:6px solid var(--ring,#16d75f);border-left-color:transparent;border-radius:50%;transform:rotate(30deg)}.hx23-score-label{font-size:10px;font-weight:950;margin-top:7px}
 .hx23-ai-facts{border:1px solid #1c384d;border-radius:7px;padding:9px 10px}.hx23-fact{display:flex;justify-content:space-between;gap:10px;padding:6px 0;font-size:9px}.hx23-fact span:first-child{color:#a7b4be}.hx23-fact b{font-size:10px}
-.hx23-levels{display:grid;grid-template-columns:1fr 1fr 1fr;border:1px solid #1c384d;border-radius:7px;margin-top:10px;overflow:hidden}.hx23-level{padding:9px 6px;text-align:center;border-right:1px solid #1c384d}.hx23-level:last-child{border-right:0}.hx23-level span{display:block;font-size:8px;color:#9babb7;text-transform:uppercase}.hx23-level b{display:block;margin-top:5px;font-size:11px}
+.hx23-levels{display:grid;grid-template-columns:1fr 1fr 1fr;border:1px solid #1c384d;border-radius:7px;margin-top:10px;overflow:hidden}.hx23-level{padding:9px 6px;text-align:center;border-right:1px solid #1c384d}.hx23-level:last-child{border-right:0}.hx23-level span{display:block;font-size:8px;color:#9babb7;text-transform:uppercase}.hx23-level b{display:block;margin-top:5px;font-size:11px}.hx23-target-ladder{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:7px}.hx23-target-step{border:1px solid #1c384d;border-radius:6px;background:#061721;padding:7px 5px;text-align:center}.hx23-target-step span{display:block;font-size:7.5px;color:#8fa2b1;text-transform:uppercase}.hx23-target-step b{display:block;margin-top:3px;font-size:11px}.hx23-target-step em{display:block;margin-top:2px;font-size:8px;font-style:normal;color:#aab9c4}.hx23-target-step em.green{color:#16d75f}.hx23-target-step em.red{color:#ff4b54}.hx23-target-step em.yellow{color:#f6c344}@media(max-width:520px){.hx23-target-ladder{gap:4px}.hx23-target-step{padding:6px 3px}.hx23-target-step b{font-size:10px}.hx23-target-step em{font-size:7.5px}}
 .hx23-summary{border-top:1px solid #183247;margin-top:11px;padding-top:10px}.hx23-summary h4{font-size:10px;text-transform:uppercase;margin:0 0 7px}.hx23-summary p{font-size:9.5px;color:#b1c0cb;line-height:1.5;margin:0}
 .hx23-plan-btn{width:100%;height:35px!important;min-height:0!important;border:1px solid #29465d!important;background:#0a1a26!important;border-radius:4px!important;color:#b6c8d5!important;font-size:9px!important;margin-top:11px;box-shadow:none!important}
 .hx23-events-panel{height:auto!important;min-height:176px;overflow:visible!important}.hx23-events{padding:7px 12px;overflow:visible}.hx23-event{display:grid;grid-template-columns:72px minmax(0,1fr);gap:9px;padding:9px 0;border-bottom:1px solid #102638;font-size:9px;align-items:start;min-height:38px}.hx23-event:last-child{border-bottom:0}.hx23-event-time{color:#829bad;line-height:1.35;white-space:normal}.hx23-event-name{color:#dbe5ec;line-height:1.4;white-space:normal;overflow-wrap:anywhere;word-break:normal}
@@ -1593,6 +1601,7 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
 .hx23-watch-table th{padding:8px!important;font-size:8px!important;color:#7f9aac!important;background:#071724!important;border-bottom:1px solid #1a3a50!important}
 .hx23-watch-table td{padding:9px 8px!important;font-size:9.5px!important;border-bottom:1px solid #132c3e!important}
 .hx23-watch-table tbody tr{cursor:pointer}.hx23-watch-table tbody tr:hover td{background:#092033!important}
+.hx23-watch-table .hx-plan-row{cursor:default}.hx23-watch-table .hx-plan-row:hover td{background:#061521!important}
 .hx23-watch-symbol{font-size:11px;font-weight:950}.hx23-watch-sub{font-size:7.5px;color:#6f8798;margin-top:2px}
 .hx23-watch-note{margin-top:9px;color:#71899a;font-size:8.5px;line-height:1.45}
 
@@ -1639,6 +1648,48 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
   .hx23-event-time,.hx23-event-name{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere!important}
 }
 </style>
+
+<style id="hx-paper-trading-v245">
+.mock-paper-btn{
+  height:42px;border:1px solid #8b5cf6;border-radius:5px;
+  background:linear-gradient(180deg,#6d28d9,#4c1d95);color:#fff;
+  font-size:10.5px;font-weight:950;letter-spacing:.35px;cursor:pointer;padding:0 10px;
+  box-shadow:0 5px 16px rgba(109,40,217,.22)
+}
+.mock-paper-btn:hover{border-color:#c4b5fd;background:linear-gradient(180deg,#7c3aed,#5b21b6)}
+@media(max-width:1200px){.mock-paper-btn{display:block!important}}
+#paperJournalPanel.hx-paper-visible{
+  position:fixed!important;left:50%!important;top:5vh!important;transform:translateX(-50%)!important;
+  width:min(1220px,96vw)!important;max-width:1220px!important;max-height:90vh!important;
+  overflow:auto!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;
+  z-index:10050!important;margin:0!important;padding:14px!important;
+  background:linear-gradient(180deg,#111827,#07101f)!important;
+  border:1px solid #6d28d9!important;box-shadow:0 28px 80px rgba(0,0,0,.65)!important
+}
+#paperJournalPanel.hx-paper-visible>summary{display:none!important}
+#paperJournalPanel.hx-paper-visible .compact-body{display:block!important}
+.hx-paper-open:before{
+  content:"";position:fixed;inset:0;background:rgba(1,5,15,.78);z-index:10040;
+  backdrop-filter:blur(2px)
+}
+.hx-paper-toolbar{
+  position:sticky;top:-14px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;
+  margin:-14px -14px 12px;padding:12px 14px;background:#090f1c;border-bottom:1px solid #37245f
+}
+.hx-paper-toolbar b{font-size:14px;color:#c4b5fd;letter-spacing:.6px}
+.hx-paper-toolbar span{font-size:10px;color:#94a3b8;margin-left:7px}
+.hx-paper-toolbar-actions{display:flex;gap:8px}
+.hx-paper-toolbar button{border-radius:5px;padding:8px 11px;font-size:10px;font-weight:900;cursor:pointer}
+.hx-paper-log{border:1px solid #7c3aed;background:#5b21b6;color:white}
+.hx-paper-close{border:1px solid #475569;background:#111827;color:#e2e8f0}
+#paperJournalPanel.hx-paper-visible .table-wrap{overflow:auto;max-height:54vh}
+@media(max-width:700px){
+  #paperJournalPanel.hx-paper-visible{top:2vh!important;width:98vw!important;max-height:96vh!important;padding:10px!important}
+  .hx-paper-toolbar{top:-10px;margin:-10px -10px 10px;padding:10px;align-items:flex-start;flex-direction:column}
+  .hx-paper-toolbar-actions{width:100%}.hx-paper-toolbar-actions button{flex:1}
+}
+</style>
+<!-- Halifax patch: v24.7 T1-T2-T3 visible / explicit target ladder and chart lines -->
 </head>
 <body>
 <div class="container">
@@ -1647,7 +1698,7 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
   <header class="hx23-topbar">
     <div class="hx23-brand">
       <div class="hx23-logo"><span>H</span></div>
-      <div><div class="hx23-brand-title">HALIFAX <span class="hx23-version">v24.4</span></div><div class="hx23-brand-sub">TRADE ENGINE</div></div>
+      <div><div class="hx23-brand-title">HALIFAX <span class="hx23-version">v24.9.1</span></div><div class="hx23-brand-sub">TRADE ENGINE</div></div>
     </div>
     <div class="hx23-top-center">24 HOUR MARKET TAPE <span class="hx23-live">AUTO</span></div>
     <div class="hx23-top-tools">
@@ -1706,7 +1757,7 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
           <div><nav class="hx23-mini-wheel" aria-label="Analysis wheel"><button class="hx23-mini-item hx23-mi-top" onclick="hx23OpenMenu('technical')"><em>⌾</em><span>Technical</span></button><button class="hx23-mini-item hx23-mi-left" onclick="hx23OpenMenu('fund')"><em>▤</em><span>Fundamental</span></button><button class="hx23-mini-item hx23-mi-right" onclick="hx23OpenMenu('ai')"><em>H</em><span>AI Review</span></button><button class="hx23-mini-center" onclick="hx23OpenMenu('technical')">Analysis</button></nav><div class="hx23-wheel-caption">Analysis</div></div>
           <div><nav class="hx23-mini-wheel" aria-label="Market wheel"><button class="hx23-mini-item hx23-mi-top" onclick="hx23OpenMenu('macro')"><em>⌕</em><span>Macro</span></button><button class="hx23-mini-item hx23-mi-left" onclick="hx23OpenMenu('government')"><em>▦</em><span>Gov</span></button><button class="hx23-mini-item hx23-mi-right" onclick="hx23OpenMenu('bear')"><em>☷</em><span>Bear Radar</span></button><button class="hx23-mini-center" onclick="hx23OpenMenu('macro')">Market</button></nav><div class="hx23-wheel-caption">Market</div></div>
           <div><nav class="hx23-mini-wheel" aria-label="Flow wheel"><button class="hx23-mini-item hx23-mi-top" onclick="hx23OpenMenu('options')"><em>⚙</em><span>Options</span></button><button class="hx23-mini-item hx23-mi-left" onclick="hx23OpenMenu('flow')"><em>☆</em><span>Smart Money</span></button><button class="hx23-mini-item hx23-mi-right" onclick="hx23OpenMenu('moveclock')"><em>◷</em><span>Move Clock</span></button><button class="hx23-mini-item hx23-mi-bottom" onclick="hx23OpenMenu('leadlag')"><em>⇢</em><span>Lead / Lag</span></button><button class="hx23-mini-center" onclick="hx23OpenMenu('leadlag')">Flow</button></nav><div class="hx23-wheel-caption">Flow &amp; Events</div></div>
-          <div><nav class="hx23-mini-wheel" aria-label="Desk wheel"><button class="hx23-mini-item hx23-mi-top" onclick="hx23OpenMenu('list')"><em>◎</em><span>My Stocks</span></button><button class="hx23-mini-item hx23-mi-left" onclick="hx23OpenMenu('news')"><em>▧</em><span>News</span></button><button class="hx23-mini-item hx23-mi-right" onclick="hx23OpenMenu('ai')"><em>H</em><span>Trade Plan</span></button><button class="hx23-mini-center" onclick="hx23OpenMenu('list')">My Desk</button></nav><div class="hx23-wheel-caption">My Desk</div></div>
+          <div><nav class="hx23-mini-wheel" aria-label="Desk wheel"><button class="hx23-mini-item hx23-mi-top" onclick="hx23OpenMenu('list')"><em>◎</em><span>My Stocks</span></button><button class="hx23-mini-item hx23-mi-left" onclick="hx23OpenMenu('news')"><em>▧</em><span>News</span></button><button class="hx23-mini-item hx23-mi-right" onclick="hx23OpenMenu('ai')"><em>H</em><span>Trade Plan</span></button><button class="hx23-mini-item hx23-mi-bottom" onclick="openPaperTrading()"><em>◫</em><span>Paper</span></button><button class="hx23-mini-center" onclick="openPaperTrading()">My Desk</button></nav><div class="hx23-wheel-caption">My Desk</div></div>
         </div>
       </div>
     </section>
@@ -1722,15 +1773,20 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
             <div class="hx23-score-card"><div class="hx23-ek">Halifax Rating</div><div class="hx23-score-ring yellow" id="hx23ScoreRing"><span id="hx23AiScore">—</span></div><div class="hx23-score-label yellow" id="hx23AiDirection">WAIT</div></div>
             <div class="hx23-ai-facts">
               <div class="hx23-fact"><span>Trend</span><b id="hx23AiTrend">—</b></div>
-              <div class="hx23-fact"><span>Calibrated P</span><b id="hx23AiConfidence">—</b></div>
+              <div class="hx23-fact"><span>P(T2) Hit Chance</span><b id="hx23AiConfidence">—</b></div>
               <div class="hx23-fact"><span>Risk Level</span><b id="hx23AiRisk">—</b></div>
               <div class="hx23-fact"><span>Timeframe</span><b id="hx23AiTimeframe">Swing</b></div>
             </div>
           </div>
           <div class="hx23-levels">
             <div class="hx23-level"><span>Entry Zone</span><b class="green" id="hx23Entry">—</b></div>
-            <div class="hx23-level"><span>Target</span><b class="green" id="hx23Target">—</b></div>
+            <div class="hx23-level"><span>T2 Target</span><b class="green" id="hx23Target">—</b></div>
             <div class="hx23-level"><span>Stop Level</span><b class="red" id="hx23Stop">—</b></div>
+          </div>
+          <div class="hx23-target-ladder" id="hx23TargetLadder">
+            <div class="hx23-target-step"><span>T1 First Target</span><b class="green" id="hx23T1Price">—</b><em id="hx23T1Prob">—</em></div>
+            <div class="hx23-target-step"><span>T2 Main Target</span><b class="green" id="hx23T2Price">—</b><em id="hx23T2Prob">—</em></div>
+            <div class="hx23-target-step"><span>T3 Runner</span><b class="green" id="hx23T3Price">—</b><em id="hx23T3Prob">—</em></div>
           </div>
           <div class="hx23-summary"><h4>AI Summary • Target Movers</h4><p id="hx23Summary">Run Analyze. Halifax will show verified price/technical/macro context when the required public data loads; missing data is not guessed.</p><div class="hx23-target-factors" id="hx23TargetFactors"><div class="hx23-target-factor yellow">Target-sensitive news, earnings, macro events and options context will appear here after analysis.</div></div><div class="hx23-target-note">Price targets remain model outputs, not guarantees. Re-run the analysis after a material catalyst or large price move.</div></div>
           <button class="hx23-plan-btn" onclick="hx23OpenMenu('technical')">VIEW FULL ANALYSIS →</button>
@@ -1754,7 +1810,7 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
     <div class="card header">
         <div class="brand-stack">
             <div class="terminal-kicker"><span class="kicker-dot"></span> HALIFAX QUANT RESEARCH TERMINAL</div>
-            <div class="title"><span class="brand-mark">HX</span><span>Halifax Trade Engine <span class="version-tag">v24.4 Entry Confirmation</span></span></div>
+            <div class="title"><span class="brand-mark">HX</span><span>Halifax Trade Engine <span class="version-tag">v24.9.1 Paper Trading</span></span></div>
             <div class="subtitle">Predictive swing research • Unified market guidance • Federal contract radar • Options • Bonds • Event guardrails</div>
         </div>
         <div class="header-actions"><div class="badge system-badge"><span class="status-dot"></span><span id="engineStatus">Engine ready</span></div></div>
@@ -1795,7 +1851,7 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
 
       <section class="mock-panel hx-active-panel" id="hxActiveStocksPanel">
         <div class="hx-active-head">
-          <div><div class="mock-panel-title">My Stock Watch</div><div class="hx-active-sub">Your watchlist with active quote, trend, volume and session information. Public data may be delayed and is not broker-certified.</div></div>
+          <div><div class="mock-panel-title">My Stock Watch</div><div class="hx-active-sub">Your ranked watchlist with live quote/trend data plus the Tue Sep 8 reference trade plan beneath each ticker. Public data may be delayed and is not broker-certified.</div></div>
           <div class="hx-active-actions"><span id="hxActiveStatus" class="hx-active-status">Loading…</span><button type="button" class="hx-mini-btn" onclick="window.editActiveStocks?.()">Edit List</button><button type="button" class="hx-mini-btn" onclick="window.refreshActiveStocks?.(true)">↻ Refresh</button></div>
         </div>
         <div class="hx-active-table-wrap">
@@ -1804,6 +1860,7 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
             <tbody id="hxActiveStockRows"><tr><td colspan="8" class="tiny">Loading watchlist quotes…</td></tr></tbody>
           </table>
         </div>
+        <div class="hx-active-subrow" style="padding:7px 10px 9px">Reference plan is a Sep 4 close snapshot for Tue Sep 8. Confirm the current Halifax signal and live price before using any trigger, stop or target.</div>
       </section>
 
       <section class="mock-panel mock-command">
@@ -1817,7 +1874,7 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
           <div class="mock-dcell"><div id="mkTicker" class="mock-ticker">—</div><div id="mkCompany" class="mock-company">Enter a ticker</div><div id="mkSector" class="mock-meta">Sector: —<br>Industry: —</div></div>
           <div class="mock-dcell"><div class="mock-current-label">Current Price</div><div id="mkPrice" class="mock-current-price">—</div><div id="mkMove" class="mock-current-move yellow">—</div><div id="mkQuoteTime" class="mock-current-time">Run Analyze</div></div>
           <div class="mock-dcell mock-call"><div class="mock-call-title">Halifax Predictive Trade Decision</div><div id="mkDirection" class="mock-direction yellow">WAIT</div><div class="mock-scorepair"><div><div class="label">Score</div><div id="mkScore" class="value yellow">—</div></div><div><div class="label">Calibrated P</div><div id="mkConfidence" class="value yellow">—</div></div></div></div>
-          <div class="mock-dcell"><div class="mock-levels"><div class="mock-level"><div class="l">Entry Zone</div><div id="mkEntry" class="v blue">—</div></div><div class="mock-level"><div class="l">Stop Loss</div><div id="mkStop" class="v red">—</div></div><div class="mock-level"><div class="l">Target 1</div><div id="mkT1" class="v green">—</div></div><div class="mock-level"><div class="l">Target 2</div><div id="mkT2" class="v green">—</div></div></div><div class="mock-level-bottom"><div><div class="mock-small-label">Risk / Reward</div><div id="mkRR" class="v">—</div></div><div><div class="mock-small-label">Plan Range</div><div id="mkRange" class="v">—</div></div></div></div>
+          <div class="mock-dcell"><div class="mock-levels"><div class="mock-level"><div class="l">Entry Zone</div><div id="mkEntry" class="v blue">—</div></div><div class="mock-level"><div class="l">Stop Loss</div><div id="mkStop" class="v red">—</div></div><div class="mock-level"><div class="l">T1 Target</div><div id="mkT1" class="v green">—</div></div><div class="mock-level"><div class="l">T2 Target</div><div id="mkT2" class="v green">—</div></div><div class="mock-level"><div class="l">T3 Runner</div><div id="mkT3" class="v green">—</div></div></div><div class="mock-level-bottom"><div><div class="mock-small-label">Risk / Reward</div><div id="mkRR" class="v">—</div></div><div><div class="mock-small-label">Plan Range</div><div id="mkRange" class="v">—</div></div></div></div>
           <div class="mock-dcell"><div class="mock-factor-title">Key Factors</div><ul id="mkFactors" class="mock-factor-list"><li>Run Analyze to load verified factors.</li></ul><button class="mock-full-btn" onclick="openMockResearch('mockTechnical')">View Full Analysis →</button></div>
         </div>
       </section>
@@ -1943,7 +2000,7 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
           </div>
         </div>
       </section>
-      <div class="mock-footer"><span>This tool is for informational research only and does not constitute financial advice.</span><span><span class="mock-live-dot"></span><span id="mkFooterTime">Data updates with analysis</span> &nbsp; Halifax Trade Engine v24.4</span></div>
+      <div class="mock-footer"><span>This tool is for informational research only and does not constitute financial advice.</span><span><span class="mock-live-dot"></span><span id="mkFooterTime">Data updates with analysis</span> &nbsp; Halifax Trade Engine v24.9.1</span></div>
     </div>
 
     <div class="card command-card">
@@ -2091,6 +2148,10 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
     <details id="paperJournalPanel" class="card compact-details">
         <summary>Paper Signal Journal — Local Track Record</summary>
         <div class="compact-body">
+            <div class="hx-paper-toolbar">
+                <div><b>PAPER TRADING</b><span> Local Halifax track record</span></div>
+                <div class="hx-paper-toolbar-actions"><button type="button" class="hx-paper-log" onclick="logPaperPlan()">LOG CURRENT PLAN</button><button type="button" class="hx-paper-close" onclick="closePaperTrading()">CLOSE</button></div>
+            </div>
             <div class="panel-title purple">Transparent Paper-Trade Record</div>
             <div class="bt-note">Use <b>PAPER TRADE</b> after a Halifax LONG or SHORT signal. The journal stores the exact entry, stop, target, score and timestamp in this browser. Closing a paper signal requires you to enter the exit price manually; Halifax then calculates the realized R result. It does not invent fills or reconstruct an unobserved price path.</div>
             <div id="paperJournalOutput"></div>
@@ -2192,7 +2253,7 @@ body{background:#020a12!important;padding:0!important;overflow-x:hidden}
 "use strict";
 
 let chart, candleSeries, ema9Series, ema21Series, sma50Series, sma200Series;
-let entryPriceLine, stopPriceLine, target1PriceLine, target2PriceLine;
+let entryPriceLine, stopPriceLine, target1PriceLine, target2PriceLine, target3PriceLine;
 let lastPlanText = "";
 let lastAnalysis = null, lastTrade = null;
 const responseCache = new Map();
@@ -2458,26 +2519,85 @@ async function parseJsonResponse(r){
     if(!text||text.length<2)throw new Error("empty response");
     try{return JSON.parse(text);}catch(e){throw new Error("invalid JSON");}
 }
+const HX_DATA_GATEWAY_KEY="halifaxDataGateway";
+const HX_DATA_GATEWAY_DISABLED="__HALIFAX_GATEWAY_DISABLED__";
+const HX_DATA_GATEWAY_AUTO="https://halifax-market-data-gateway-1cedricjames-1290.vercel.app/api";
+function hxStoredGateway(){
+    try{return localStorage.getItem(HX_DATA_GATEWAY_KEY);}catch(e){return null;}
+}
+function hxDataGatewayBase(){
+    const saved=hxStoredGateway();
+    if(saved===HX_DATA_GATEWAY_DISABLED)return "";
+    const chosen=window.HALIFAX_DATA_GATEWAY||(saved!==null?saved:HX_DATA_GATEWAY_AUTO);
+    return String(chosen||"").trim().replace(/\/+$/,'');
+}
+function hxDataGatewayUrl(target,baseOverride=null){
+    const base=String(baseOverride??hxDataGatewayBase()).trim().replace(/\/+$/,'');
+    if(!base)return null;
+    if(/\/proxy$/i.test(base))return `${base}?url=${encodeURIComponent(target)}`;
+    return `${base}/proxy?url=${encodeURIComponent(target)}`;
+}
+function hxNormalizeGatewayJson(data){
+    if(jsonLooksUsable(data))return data;
+    const candidates=[data?.data,data?.body,data?.response,data?.result];
+    for(const candidate of candidates){
+        if(jsonLooksUsable(candidate))return candidate;
+        if(typeof candidate==="string"){try{const parsed=JSON.parse(candidate);if(jsonLooksUsable(parsed))return parsed;}catch(e){}}
+    }
+    return data;
+}
+async function hxGatewayJson(target,timeoutMs=7000,baseOverride=null){
+    const gateway=hxDataGatewayUrl(target,baseOverride);if(!gateway)throw new Error("Halifax data gateway is not configured");
+    const r=await fetchWithTimeout(gateway,{headers:{accept:"application/json"}},timeoutMs);
+    return hxNormalizeGatewayJson(await parseJsonResponse(r));
+}
+async function hxGatewayText(target,timeoutMs=9000,baseOverride=null){
+    const gateway=hxDataGatewayUrl(target,baseOverride);if(!gateway)throw new Error("Halifax data gateway is not configured");
+    const r=await fetchWithTimeout(gateway,{headers:{accept:"text/plain,*/*"}},timeoutMs);
+    if(!r.ok)throw new Error(`HTTP ${r.status}`);const t=await r.text();if(!t)throw new Error("empty response");return t;
+}
+async function hxTestGateway(baseOverride=null){
+    const base=String(baseOverride??hxDataGatewayBase()).trim().replace(/\/+$/,'');
+    if(!base)return {ok:false,disabled:true,error:"Gateway disabled"};
+    const target=`https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1d&range=5d&_hx=${Date.now()}`;
+    const started=Date.now();
+    try{
+        const data=await hxGatewayJson(target,8000,base);
+        const result=data?.chart?.result?.[0];
+        if(!result?.meta)throw new Error("Gateway responded but Yahoo chart payload was missing");
+        const status={ok:true,base,latencyMs:Date.now()-started,checkedAt:Date.now(),error:""};
+        window.HALIFAX_GATEWAY_STATUS=status;return status;
+    }catch(e){
+        const status={ok:false,base,latencyMs:Date.now()-started,checkedAt:Date.now(),error:String(e?.message||e)};
+        window.HALIFAX_GATEWAY_STATUS=status;return status;
+    }
+}
+window.hxTestGateway=hxTestGateway;
 async function fetchJson(url){
     const cached=responseCache.get(url);
     if(cached&&cached.expires>Date.now())return cached.data;
     if(cached)responseCache.delete(url);
+    // Primary path: Halifax's own server-side gateway. This avoids browser CORS failures.
+    if(hxDataGatewayBase()){
+        try{const data=await hxGatewayJson(url,6500);if(!jsonLooksUsable(data))throw new Error("unusable gateway response");responseCache.set(url,{data,expires:Date.now()+15000});return data;}
+        catch(e){window.HALIFAX_LAST_GATEWAY_ERROR=String(e?.message||e);console.warn("Halifax gateway request failed; trying public fallbacks",e);}
+    }
     const alternate=yahooAlternateUrl(url);
     const read=async(u,t)=>{const data=await parseJsonResponse(await fetchWithTimeout(u,{},t));if(!jsonLooksUsable(data))throw new Error("unusable response");return data;};
-    // Fast path: try both Yahoo hosts at the same time instead of waiting for serial timeouts.
+    // Legacy fallbacks remain available until the gateway is configured.
     const direct=[read(url,4600)];if(alternate)direct.push(read(alternate,4600));
     try{const data=await Promise.any(direct);responseCache.set(url,{data,expires:Date.now()+15000});return data;}catch(e){}
-    // Backup path: race independent browser proxies. This sharply reduces worst-case wait time.
     const proxyUrls=[
         `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`,
         `https://corsproxy.io/?url=${encodeURIComponent(url)}`,
         `https://proxy.cors.sh/${url}`
     ];
     try{const data=await Promise.any(proxyUrls.map(u=>read(u,7000)));responseCache.set(url,{data,expires:Date.now()+15000});return data;}
-    catch(e){console.warn("Halifax market-data failure",url,e);throw new Error("Market data could not be loaded. Yahoo/direct access plus CorsProxy.io, AllOrigins, and CORS.SH all failed or timed out. This is a data-source/CORS connection problem, not a trade-score calculation error.");}
+    catch(e){console.warn("Halifax market-data failure",url,e);throw new Error(hxDataGatewayBase()?`Halifax data gateway and public fallbacks failed${window.HALIFAX_LAST_GATEWAY_ERROR?`: ${window.HALIFAX_LAST_GATEWAY_ERROR}`:""}.`:`Market data could not be loaded. Configure the Halifax Data Gateway to eliminate Yahoo/browser CORS failures.`);}
 }
 async function fetchJsonFresh(url){
     const sep=String(url).includes("?")?"&":"?",freshUrl=`${url}${sep}_hx=${Date.now()}`;
+    if(hxDataGatewayBase()){try{return await hxGatewayJson(freshUrl,6500);}catch(e){window.HALIFAX_LAST_GATEWAY_ERROR=String(e?.message||e);console.warn("Halifax fresh gateway request failed; trying public fallbacks",e);}}
     const alternate=yahooAlternateUrl(freshUrl);
     const read=async(u,t)=>{const data=await parseJsonResponse(await fetchWithTimeout(u,{},t));if(!jsonLooksUsable(data))throw new Error("unusable response");return data;};
     const direct=[read(freshUrl,4200)];if(alternate)direct.push(read(alternate,4200));
@@ -2487,6 +2607,7 @@ async function fetchJsonFresh(url){
 }
 
 async function fetchTextWithFallback(url){
+    if(hxDataGatewayBase()){try{return await hxGatewayText(url,9000);}catch(e){window.HALIFAX_LAST_GATEWAY_ERROR=String(e?.message||e);console.warn("Halifax text gateway failed; trying public fallbacks",e);}}
     const attempts=[
         {name:"Direct",run:async()=>{const r=await fetchWithTimeout(url,{},7000);if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.text();}},
         {name:"AllOrigins",run:async()=>{const r=await fetchWithTimeout(`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`,{},9000);if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.text();}},
@@ -3200,6 +3321,7 @@ function calendarDayDelta(year,month,day){
     return Math.round((b-a)/86400000);
 }
 async function fetchTextFast(url,timeoutMs=5200){
+    if(hxDataGatewayBase()){try{return await hxGatewayText(url,Math.max(timeoutMs,6500));}catch(e){}}
     const read=async u=>{const r=await fetchWithTimeout(u,{},timeoutMs);if(!r.ok)throw new Error(`HTTP ${r.status}`);const t=await r.text();if(!t||t.length<50)throw new Error("empty text");return t;};
     const routes=[url,`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`,`https://corsproxy.io/?url=${encodeURIComponent(url)}`];
     return Promise.any(routes.map(read));
@@ -3695,6 +3817,7 @@ function renderChart(data,trade){
             stopPriceLine=candleSeries.createPriceLine({price:trade.stop,color:"#f87171",lineWidth:2,lineStyle:LightweightCharts.LineStyle.Dashed,axisLabelVisible:true,title:`Stop ${down}`});
             target1PriceLine=candleSeries.createPriceLine({price:trade.t1,color:"#facc15",lineWidth:1,lineStyle:LightweightCharts.LineStyle.Dotted,axisLabelVisible:true,title:`T1 ${up}`});
             target2PriceLine=candleSeries.createPriceLine({price:trade.t2,color:"#4ade80",lineWidth:2,lineStyle:LightweightCharts.LineStyle.Dashed,axisLabelVisible:true,title:`T2 ${up}`});
+            target3PriceLine=candleSeries.createPriceLine({price:trade.t3,color:"#22c55e",lineWidth:2,lineStyle:LightweightCharts.LineStyle.Dotted,axisLabelVisible:true,title:`T3 ${up}`});
         }
         chart.timeScale().fitContent();
         return true;
@@ -3705,7 +3828,7 @@ function renderChart(data,trade){
     }
 }
 function setSeries(series,data,period,type){const values=type==="ema"?emaSeries(data.close,period):data.close.map((_,i)=>i+1>=period?mean(data.close.slice(i+1-period,i+1)):null);const rows=[];for(let i=0;i<values.length;i++)if(Number.isFinite(values[i]))rows.push({time:data.candles[i].time,value:values[i]});series.setData(rows);}
-function clearPriceLines(){if(!candleSeries)return;for(const line of [entryPriceLine,stopPriceLine,target1PriceLine,target2PriceLine])if(line)try{candleSeries.removePriceLine(line)}catch(e){}entryPriceLine=stopPriceLine=target1PriceLine=target2PriceLine=null;}
+function clearPriceLines(){if(!candleSeries)return;for(const line of [entryPriceLine,stopPriceLine,target1PriceLine,target2PriceLine,target3PriceLine])if(line)try{candleSeries.removePriceLine(line)}catch(e){}entryPriceLine=stopPriceLine=target1PriceLine=target2PriceLine=target3PriceLine=null;}
 
 function renderRegime(analysis,benchmarkData){
     const p=analysis.primary,regime=marketRegime(benchmarkData),volatility=p.price?100*p.atr/p.price:0,m=analysis.macroContext,regimeDetail=detailedMarketRegime(benchmarkData,m?.vixPrice??null);
@@ -4059,7 +4182,7 @@ Confirmation: ${plain.confirm}
 Invalidation: ${plain.fail}
 Trend grade: ${plain.grades.trend.grade} (${plain.grades.trend.score}/100) | Entry grade: ${plain.grades.entry.grade} (${plain.grades.entry.score}/100) | History grade: ${plain.grades.history.grade} (${plain.grades.history.score}/100) | Overall: ${plain.grades.overall.grade} (${plain.grades.overall.score}/100)
 Execution score: ${analysis.score} | Technical score: ${analysis.technicalScore} | Direction control: PRICE ACTION / MTF (secondary overlays cannot flip LONG/SHORT) | Model strength: ${analysis.predictionStrength??analysis.confidence}/100 (ranking score, not probability)
-Calibrated price-action probability: ${analysis.calibratedProjection?.available?`P(T1) ${projectionPct(analysis.calibratedProjection.pT1)} | P(T2) ${projectionPct(analysis.calibratedProjection.pT2)} | P(T3) ${projectionPct(analysis.calibratedProjection.pT3)} | 90% T2 range ${projectionPct(analysis.calibratedProjection.t2.lo)}-${projectionPct(analysis.calibratedProjection.t2.hi)} | ${analysis.calibratedProjection.samples} samples | Brier ${Number.isFinite(analysis.calibratedProjection.brier)?analysis.calibratedProjection.brier.toFixed(3):"N/A"} (${analysis.calibratedProjection.testCount} walk-forward tests)`:`Unavailable: ${analysis.calibratedProjection?.reason||"insufficient history"}`}
+Calibrated price-action probability: ${analysis.calibratedProjection?.available?`T1 ${Number.isFinite(trade?.t1)?"$"+trade.t1.toFixed(2):"—"} / P ${projectionPct(analysis.calibratedProjection.pT1)} | T2 ${Number.isFinite(trade?.t2)?"$"+trade.t2.toFixed(2):"—"} / P ${projectionPct(analysis.calibratedProjection.pT2)} | T3 ${Number.isFinite(trade?.t3)?"$"+trade.t3.toFixed(2):"—"} / P ${projectionPct(analysis.calibratedProjection.pT3)} | 90% T2 range ${projectionPct(analysis.calibratedProjection.t2.lo)}-${projectionPct(analysis.calibratedProjection.t2.hi)} | ${analysis.calibratedProjection.samples} samples | Brier ${Number.isFinite(analysis.calibratedProjection.brier)?analysis.calibratedProjection.brier.toFixed(3):"N/A"} (${analysis.calibratedProjection.testCount} walk-forward tests)`:`Unavailable: ${analysis.calibratedProjection?.reason||"insufficient history"}`}
 Historical validation: ${analysis.analogForecast?.samples>=12?`${analysis.analogForecast.samples} similar point-in-time setups | 5D ${analysis.analogForecast.upRate5?.toFixed(0)??"—"}% up | 10D ${analysis.analogForecast.upRate.toFixed(0)}% up | 20D ${analysis.analogForecast.upRate20?.toFixed(0)??"—"}% up | 10D median ${signed(analysis.analogForecast.medianReturn,1)}%`:"Insufficient comparable samples"}\nSmart-money filing context: ${analysis.smartMoneyContribution>=0?"+":""}${analysis.smartMoneyContribution||0} context points | confidence only; no LONG/SHORT direction flip | political trades informational only
 Fundamental quality context: ${analysis.fundamentalContribution>=0?"+":""}${analysis.fundamentalContribution||0} context points | not included in execution score | ${analysis.fundamentalEventContext?.available&&Number.isFinite(analysis.fundamentalEventContext.qualityScore)?`${analysis.fundamentalEventContext.qualityGrade} ${Math.round(analysis.fundamentalEventContext.qualityScore)}/100`:"Unavailable / not scored"}
 Federal contract radar: ${analysis.federalContractContext?.available?(analysis.federalContractContext.rows?.length?`${analysis.federalContractContext.rows.length} matched new prime award(s) | ${fcCompactAmount(analysis.federalContractContext.total)} award amount total | top materiality ${analysis.federalContractContext.top?.impact?.label||"UNSCORED"} | recipient ${analysis.federalContractContext.searchName}`:`0 matched new prime awards in ${analysis.federalContractContext.lookback} days | recipient ${analysis.federalContractContext.searchName}`):"Unavailable / disabled / still loading"} | public-information context only; no execution-score or direction change
@@ -4091,7 +4214,7 @@ function logPaperPlan(){
     if(!["LONG","SHORT"].includes(lastAnalysis.direction)){alert("Halifax is currently WAIT. There is no authorized LONG or SHORT plan to log.");return;}
     const rows=readPaperJournal(),plain=buildPlainEnglishExplanation(lastAnalysis,lastTrade),d=lastAnalysis.primary;
     rows.push({id:Date.now()+Math.random(),loggedAt:Date.now(),dataTime:(d.dataTime||d.candles?.at(-1)?.time||null),ticker:d.ticker,direction:lastAnalysis.direction,entry:lastTrade.entry,stop:lastTrade.stop,target:lastTrade.t2,score:lastAnalysis.score,strength:lastAnalysis.predictionStrength??lastAnalysis.confidence,grade:plain.grades.overall.grade,status:"OPEN"});
-    writePaperJournal(rows);document.getElementById("paperJournalPanel")?.setAttribute("open","");setStatus(`${d.ticker} paper plan logged`);
+    writePaperJournal(rows);document.getElementById("paperJournalPanel")?.setAttribute("open","");setStatus(`${d.ticker} paper plan logged`);openPaperTrading();
 }
 function closePaperSignal(id){
     const rows=readPaperJournal(),r=rows.find(x=>String(x.id)===String(id));if(!r)return;const raw=prompt(`Enter paper exit price for ${r.ticker} ${r.direction}:`);if(raw==null)return;const exit=Number(raw);if(!Number.isFinite(exit)||exit<=0){alert("Enter a valid exit price.");return;}
@@ -4104,6 +4227,16 @@ function renderPaperJournal(){
     box.innerHTML=`<div class="journal-summary"><div class="journal-stat"><div class="j-label">Logged Signals</div><div class="j-value">${rows.length}</div></div><div class="journal-stat"><div class="j-label">Closed Paper Trades</div><div class="j-value">${closed.length}</div></div><div class="journal-stat"><div class="j-label">Manual Win Rate</div><div class="j-value ${winRate>=50?'green':'yellow'}">${closed.length?winRate.toFixed(1)+'%':'—'}</div></div><div class="journal-stat"><div class="j-label">Manual Expectancy</div><div class="j-value ${expectancy>0?'green':expectancy<0?'red':'yellow'}">${closed.length?(expectancy>=0?'+':'')+expectancy.toFixed(2)+'R':'—'}</div></div></div><div class="table-wrap"><table><thead><tr><th>Logged</th><th>Ticker</th><th>Side</th><th>Entry</th><th>Stop</th><th>Target</th><th>Score</th><th>Grade</th><th>Result</th><th>Actions</th></tr></thead><tbody>${body||'<tr><td colspan="10">No paper signals logged yet.</td></tr>'}</tbody></table></div><div class="bt-note">This journal lives only in this browser/device unless you export or copy it. Manual exits are used so the app does not fabricate fills.</div>`;
 }
 
+window.openPaperTrading=function(){
+    const panel=document.getElementById("paperJournalPanel");if(!panel)return;
+    panel.classList.add("hx-paper-visible");panel.setAttribute("open","");
+    try{renderPaperJournal();}catch(e){}
+    document.documentElement.classList.add("hx-paper-open");
+};
+window.closePaperTrading=function(){
+    const panel=document.getElementById("paperJournalPanel");if(panel)panel.classList.remove("hx-paper-visible");
+    document.documentElement.classList.remove("hx-paper-open");
+};
 async function copyTradePlan(){if(!lastPlanText){alert("Run an analysis first.");return;}try{await navigator.clipboard.writeText(lastPlanText);setStatus("Trade plan copied");}catch(e){prompt("Copy this trade plan:",lastPlanText);}}
 
 async function fetchTickerSnapshot(query){
@@ -4141,6 +4274,7 @@ function firstRowByLabel(rows,label){
     return (rows||[]).find(r=>String(r.insiderTrade||r.positions||"").toLowerCase().includes(String(label).toLowerCase()))||null;
 }
 async function fetchExternalJson(url,timeoutMs=5200){
+    if(hxDataGatewayBase()){try{return await hxGatewayJson(url,Math.max(timeoutMs,6500));}catch(e){}}
     const read=async u=>{const r=await fetchWithTimeout(u,{headers:{"accept":"application/json, text/plain, */*"}},timeoutMs);return parseJsonResponse(r);};
     const routes=[
         ()=>read(url),
@@ -4772,7 +4906,7 @@ async function runEngine(){
         renderChart(analysis.primary,trade);renderRegime(analysis,benchmarkResult);renderMTF(analysis);renderTradeOutput(analysis,trade);renderMarketGuidance(analysis.macroContext);renderBondContext(analysis.macroContext?.bondContext);renderPositionGuardrails(ticker,analysis.primary,analysis);renderNews(displayNews,ticker);
         document.getElementById("smartMoneyOutput").innerHTML='<div class="loading">Core prediction is complete. Loading insider, institutional and public-filing context in the background…</div>';
         document.getElementById("decisionCard")?.scrollIntoView({behavior:"smooth",block:"start"});
-        setStatus(`${ticker} core prediction complete`);document.title=`${ticker} | Halifax Trade Engine v24.4 Entry Confirmation`;
+        setStatus(`${ticker} core prediction complete`);document.title=`${ticker} | Halifax Trade Engine v24.9.1 Paper Trading`;
         startLiveQuoteStream(ticker,runId);
         const portfolioPromise=loadPortfolioRiskContext(ticker,analysis).catch(()=>null);
         portfolioPromise.then(pr=>{
@@ -5180,7 +5314,7 @@ function moveCoreControls(){
     <div class="mock-command-field"><label>Account Size ($)</label><input id="mockAccount" class="mock-input" type="number" value="25000" min="0" step="100"></div>
     <div class="mock-command-field"><label>Risk Per Trade (%)</label><input id="mockRisk" class="mock-input" type="number" value="1" min=".1" max="5" step=".1"></div>
     <button type="button" class="mock-analyze" onclick="mockAnalyze()">ANALYZE</button>
-    <button type="button" class="mock-util" onclick="clearMockTradeDisplay()">↻ Clear Entry / Stop / Targets</button>
+    <button type="button" class="mock-paper-btn" onclick="openPaperTrading()">◫ PAPER TRADING</button>
     <button type="button" class="mock-util" onclick="mockOpenWatchlist()">☆ Edit Watchlist</button>`;
   const srcTicker=$('ticker'),srcAccount=$('account'),srcRisk=$('risk'),srcStyle=$('style');
   if(srcTicker&&$('mockTickerInput'))$('mockTickerInput').value=srcTicker.value||'';
@@ -5238,7 +5372,7 @@ function headerTools(){
 }
 window.toggleMockRefresh=function(){const s=$('liveRefresh');if(!s)return;const on=String(s.value)!=='0';s.value=on?'0':'5';set('mkAutoRefresh',on?'OFF':'ON',on?'red':'green');if(lastAnalysis?.primary?.ticker){stopLiveQuoteStream();if(!on)startLiveQuoteStream(lastAnalysis.primary.ticker,halifaxRunId)}};
 window.openMockResearch=function(id,focusId){const d=$(id);if(!d)return;d.open=true;setTimeout(()=>{const target=focusId?$(focusId):d;target?.scrollIntoView({behavior:'smooth',block:'center'});focusId&&target?.focus?.()},30)};
-window.clearMockTradeDisplay=function(){['mkPrice','mkMove','mkScore','mkConfidence','mkEntry','mkStop','mkT1','mkT2','mkRR','mkRange','dockEntryZone','dockEntry','dockCurrent','dockEntryGrade','dockStop','dockRiskShare','dockStopPct','dockPlannedRisk','dockT1','dockT2','dockT3','dockRR','dockShares','dockPositionValue','dockRiskBudget','dockPlanRange'].forEach(id=>set(id,'—','yellow'));set('mkDirection','WAIT','yellow');set('dockDirection','WAIT','yellow');set('dockTicker','—');set('dockPlanState','Display cleared. Run Analyze to restore the current plan.');$('mkFactors').innerHTML='<li>Display cleared. Run Analyze to restore current guidance.</li>';};
+window.clearMockTradeDisplay=function(){['mkPrice','mkMove','mkScore','mkConfidence','mkEntry','mkStop','mkT1','mkT2','mkT3','mkRR','mkRange','dockEntryZone','dockEntry','dockCurrent','dockEntryGrade','dockStop','dockRiskShare','dockStopPct','dockPlannedRisk','dockT1','dockT2','dockT3','dockRR','dockShares','dockPositionValue','dockRiskBudget','dockPlanRange'].forEach(id=>set(id,'—','yellow'));set('mkDirection','WAIT','yellow');set('dockDirection','WAIT','yellow');set('dockTicker','—');set('dockPlanState','Display cleared. Run Analyze to restore the current plan.');$('mkFactors').innerHTML='<li>Display cleared. Run Analyze to restore current guidance.</li>';};
 function initShell(){
   moveCoreControls();headerTools();
   const rail=$('mockTradePlanDock');if(rail)rail.open=true;
@@ -5278,7 +5412,7 @@ function updateTradePlanDock(a,t){
 function updateCore(a,t){
   if(!a||!t)return;const d=a.primary,q=a.liveQuoteContext||{},price=Number.isFinite(q.price)?q.price:d.price,move=Number.isFinite(q.change)?q.change:(d.dayChange||0),movePct=Number.isFinite(q.changePct)?q.changePct:(d.dayChangePct||0),dir=a.direction||'WAIT',dc=clsDir(dir),m=a.macroContext||{},env=m.marketEnvironment||{},e=m.economicProbability||{};
   set('mkTicker',d.ticker||'—');set('mkPrice',moneyMock(price));set('mkMove',Number.isFinite(move)?`${move>=0?'▲':'▼'} ${signed(move,2)} (${pct(movePct,2)})`:'—',move>0?'green':move<0?'red':'yellow');set('mkQuoteTime',q.timestamp?`Quote ${formatDateTime(q.timestamp)}`:(d.dataTime?`Data ${formatDateTime(d.dataTime)}`:'Latest loaded quote'));
-  const cp=a.calibratedProjection,calP=dir!=='WAIT'&&cp?.available&&Number.isFinite(cp.pT2)?Math.round(cp.pT2*100):null;set('mkDirection',dir,dc);set('mkScore',`${a.score>=0?'+':''}${Math.round(a.score)} / 100`,dc);set('mkConfidence',calP==null?'N/A':`${calP}%`,calP==null?'yellow':calP>=60?'green':calP<=40?'red':'yellow');set('mkEntry',`${moneyMock(t.entryLow)} - ${moneyMock(t.entryHigh)}`,'blue');set('mkStop',moneyMock(t.stop),'red');set('mkT1',moneyMock(t.t1),'green');set('mkT2',moneyMock(t.t2),'green');set('mkRR',`1 : ${num(t.rr2,2)}`);set('mkRange',`${moneyMock(d.support)} - ${moneyMock(t.t3)}`);
+  const cp=a.calibratedProjection,calP=dir!=='WAIT'&&cp?.available&&Number.isFinite(cp.pT2)?Math.round(cp.pT2*100):null;set('mkDirection',dir,dc);set('mkScore',`${a.score>=0?'+':''}${Math.round(a.score)} / 100`,dc);set('mkConfidence',calP==null?'N/A':`${calP}%`,calP==null?'yellow':calP>=60?'green':calP<=40?'red':'yellow');set('mkEntry',`${moneyMock(t.entryLow)} - ${moneyMock(t.entryHigh)}`,'blue');set('mkStop',moneyMock(t.stop),'red');set('mkT1',moneyMock(t.t1),'green');set('mkT2',moneyMock(t.t2),'green');set('mkT3',moneyMock(t.t3),'green');set('mkRR',`1 : ${num(t.rr2,2)}`);set('mkRange',`${moneyMock(d.support)} - ${moneyMock(t.t3)}`);
   updateTradePlanDock(a,t);
   updateMarketSessionDesk(a);
   const reasons=(a.reasons||[]).filter(x=>x&&!String(x).includes('v21.')).slice(0,5);$('mkFactors').innerHTML=(reasons.length?reasons:['No verified key factors returned.']).map(x=>`<li>${escapeHTML(shortReason(x))}</li>`).join('');
@@ -5542,7 +5676,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now(
   'use strict';
   const $=id=>document.getElementById(id);
   const ACTIVE_KEY='halifax_active_stocks_v22';
-  const DEFAULTS=['SPY','QQQ','NVDA','AMD','IREN','HIMS','SOFI','PLTR'];
+  const DEFAULTS=['IREN','PATH','SMCI','HIMS','NVDA','PL','QQQ','ADBE','AMD','AMDL','SOFI','SPY','NVDY'];
   const PANEL_TITLES={mockTechnical:'Technical Evidence',mockMacro:'Macro & Market Data',mockGovernment:'Government Intelligence',mockOptions:'Options & Derivatives',mockSmart:'Smart Money Flow',mockFund:'Fundamentals'};
   const clsMove=v=>v>0?'green':v<0?'red':'yellow';
   const fmtPrice=v=>Number.isFinite(v)?'$'+Number(v).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):'—';
@@ -5550,13 +5684,33 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now(
   const fmtCompact=v=>Number.isFinite(v)?new Intl.NumberFormat(undefined,{notation:'compact',maximumFractionDigits:1}).format(v):'—';
   const fmtTime=ts=>{try{return Number.isFinite(ts)?new Date(ts*1000).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}):'—'}catch(e){return '—'}};
   const html=s=>typeof escapeHTML==='function'?escapeHTML(String(s??'')):String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-  function sanitizeList(raw){return [...new Set(String(raw||'').toUpperCase().split(/[\s,;]+/).map(x=>x.replace(/[^A-Z0-9.\-^=]/g,'')).filter(Boolean))].slice(0,12);}
-  function getList(){try{const saved=JSON.parse(localStorage.getItem(ACTIVE_KEY)||'[]');if(Array.isArray(saved)&&saved.length)return sanitizeList(saved.join(','));}catch(e){}try{const legacy=typeof parsePortfolioTickers==='function'?parsePortfolioTickers():[];if(legacy.length)return legacy;}catch(e){}return DEFAULTS.slice();}
+  function sanitizeList(raw){return [...new Set(String(raw||'').toUpperCase().split(/[\s,;]+/).map(x=>x.replace(/[^A-Z0-9.\-^=]/g,'')).filter(Boolean))].slice(0,20);}
+  function getList(){try{const saved=JSON.parse(localStorage.getItem(ACTIVE_KEY)||'[]');if(Array.isArray(saved)&&saved.length){let list=sanitizeList(saved.join(','));const mig='halifax_path_added_sep2026';if(!localStorage.getItem(mig)){if(!list.includes('PATH'))list=sanitizeList([...list,'PATH'].join(','));try{localStorage.setItem(ACTIVE_KEY,JSON.stringify(list));localStorage.setItem(mig,'1');}catch(e){}}return list;}}catch(e){}try{const legacy=typeof parsePortfolioTickers==='function'?parsePortfolioTickers():[];if(legacy.length)return sanitizeList(legacy.join(','));}catch(e){}return DEFAULTS.slice();}
   function saveList(list){try{localStorage.setItem(ACTIVE_KEY,JSON.stringify(list));}catch(e){}const legacy=$('portfolioTickers');if(legacy){legacy.value=list.join(', ');try{savePortfolioSettings()}catch(e){}}}
+  const WATCH_PLAN_DATE='Tue Sep 8, 2026';
+  const WATCH_PLAN={
+    IREN:{rank:1,bias:'LONG',cls:'long',trigger:'$44.78+',stop:'$42.87',t1:'$46.70',t2:'$48.61',t3:'$50.53'},
+    PATH:{rank:2,bias:'SHORT',cls:'short',trigger:'< $14.75',stop:'$15.74',t1:'$13.77',t2:'$12.78',t3:'$11.80'},
+    SMCI:{rank:3,bias:'LONG',cls:'long',trigger:'$40.95+',stop:'$39.41',t1:'$42.48',t2:'$44.02',t3:'$45.55'},
+    HIMS:{rank:4,bias:'SHORT',cls:'short',trigger:'< $27.35',stop:'$27.66',t1:'$27.04',t2:'$26.73',t3:'$26.41'},
+    NVDA:{rank:5,bias:'LONG',cls:'long',trigger:'$234.99+',stop:'$232.19',t1:'$237.79',t2:'$240.58',t3:'$243.38'},
+    PL:{rank:6,bias:'SHORT',cls:'short',trigger:'< $17.71',stop:'$18.84',t1:'$16.58',t2:'$15.45',t3:'$14.31'},
+    QQQ:{rank:7,bias:'LONG',cls:'long',trigger:'$722.58+',stop:'$719.21',t1:'$725.95',t2:'$729.32',t3:'$732.69'},
+    ADBE:{rank:8,bias:'SHORT',cls:'short',trigger:'< $263.69',stop:'$269.94',t1:'$257.45',t2:'$251.21',t3:'$244.97'},
+    AMD:{rank:9,bias:'LONG IF CONFIRMED',cls:'wait',trigger:'$479.31+',stop:'$468.41',t1:'$490.20',t2:'$501.09',t3:'$511.99'},
+    AMDL:{rank:10,bias:'LONG • HIGH RISK',cls:'wait',trigger:'$50.03+',stop:'$47.94',t1:'$52.12',t2:'$54.21',t3:'$56.30'},
+    SOFI:{rank:11,bias:'WAIT / LONG',cls:'wait',trigger:'$18.36+',stop:'$18.15',t1:'$18.57',t2:'$18.77',t3:'$18.98'},
+    SPY:{rank:12,bias:'WAIT / MILD LONG',cls:'wait',trigger:'$773.64+',stop:'$770.93',t1:'$776.35',t2:'$779.05',t3:'$781.76'},
+    NVDY:{rank:13,bias:'WAIT / INCOME',cls:'wait',trigger:'$13.17+',stop:'$13.06',t1:'$13.29',t2:'$13.40',t3:'$13.51'}
+  };
+  window.hxWatchPlanFor=symbol=>WATCH_PLAN[String(symbol||'').toUpperCase()]||null;
+  window.hxWatchRank=symbol=>WATCH_PLAN[String(symbol||'').toUpperCase()]?.rank??999;
+  window.hxWatchPlanMarkup=function(symbol){const p=window.hxWatchPlanFor(symbol);if(!p)return '';return `<div class="hx-watch-plan"><span class="hx-plan-rank">#${p.rank}</span><span class="hx-bias-chip ${p.cls}">${html(p.bias)}</span><span class="hx-plan-item"><span class="hx-plan-k">Trigger</span><span class="hx-plan-v">${html(p.trigger)}</span></span><span class="hx-plan-item"><span class="hx-plan-k">Stop</span><span class="hx-plan-v">${html(p.stop)}</span></span><span class="hx-plan-item"><span class="hx-plan-k">T1</span><span class="hx-plan-v">${html(p.t1)}</span></span><span class="hx-plan-item"><span class="hx-plan-k">T2</span><span class="hx-plan-v">${html(p.t2)}</span></span><span class="hx-plan-item"><span class="hx-plan-k">T3</span><span class="hx-plan-v">${html(p.t3)}</span></span><span class="hx-plan-note">Reference plan • ${WATCH_PLAN_DATE} • confirm live price before entry</span></div>`;};
+  function planRow(symbol,colspan=8){const markup=window.hxWatchPlanMarkup(symbol);return markup?`<tr class="hx-plan-row"><td colspan="${colspan}">${markup}</td></tr>`:'';}
   let busy=false,lastAt=0,pendingRefresh=false;
   window.getActiveStocksList=function(){return getList().slice();};
   window.editActiveStocks=function(){
-    const current=getList().join(', '),next=prompt('My Stock Watch tickers (comma separated, up to 12)',current);
+    const current=getList().join(', '),next=prompt('My Stock Watch tickers (comma separated, up to 20)',current);
     if(next===null)return;
     const list=sanitizeList(next);
     if(!list.length)return;
@@ -5567,7 +5721,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now(
   };
   function sessionChip(state){const s=typeof normalizeMarketState==='function'?normalizeMarketState(state):String(state||'').toUpperCase();if(s==='REGULAR')return ['OPEN','green'];if(s==='PRE')return ['PRE','blue'];if(s==='POST')return ['AFTER','yellow'];if(s==='OVERNIGHT')return ['OVERNIGHT','yellow'];if(s==='CLOSED')return ['CLOSED','red'];return [s||'—','yellow'];}
   async function one(symbol){let d=null,q=null;const res=await Promise.allSettled([loadTickerData(symbol,'1d','6mo'),typeof fetchLiveQuote==='function'?fetchLiveQuote(symbol):Promise.resolve(null)]);if(res[0].status==='fulfilled')d=res[0].value;if(res[1].status==='fulfilled')q=res[1].value;if(!d&&!q)throw new Error('No public data');const price=Number.isFinite(q?.price)?q.price:d?.price,chg=Number.isFinite(q?.changePct)?q.changePct:d?.dayChangePct,trend=d&&typeof classifyTimeframe==='function'?classifyTimeframe(d):null,rv=Number.isFinite(d?.volumeRatio)?d.volumeRatio:null,[session,sessionCls]=sessionChip(q?.marketState),bid=Number.isFinite(q?.bid)?q.bid:null,ask=Number.isFinite(q?.ask)?q.ask:null,stamp=Number.isFinite(q?.timestamp)?q.timestamp:d?.quoteTime||d?.dataTime;return {symbol,price,chg,trend,rv,session,sessionCls,bid,ask,stamp,volume:d?.volume,avgVolume:d?.avgVolume};}
-  window.refreshActiveStocks=async function(force=false){if(busy){if(force)pendingRefresh=true;return;}if(!force&&Date.now()-lastAt<45000)return;busy=true;const status=$('hxActiveStatus'),body=$('hxActiveStockRows'),list=getList();if(status)status.textContent=`Refreshing ${list.length} symbols…`;if(force){window.hxActiveStockData=list.map(symbol=>({symbol,loading:true}));window.renderMyStockWatch?.(window.hxActiveStockData);}if(body&&(force||!body.children.length))body.innerHTML=list.map(symbol=>`<tr class="hx-active-row" data-symbol="${html(symbol)}"><td><div class="hx-active-symbol">${html(symbol)}</div></td><td colspan="7" class="tiny">Refreshing…</td></tr>`).join('');try{const rows=await Promise.allSettled(list.map(one));const good=[];rows.forEach((r,i)=>{if(r.status==='fulfilled')good.push(r.value);else good.push({symbol:list[i],error:true});});window.hxActiveStockData=good;window.renderMyStockWatch?.(good);if(body)body.innerHTML=good.map(x=>{if(x.error)return `<tr class="hx-active-row" data-symbol="${html(x.symbol)}"><td><div class="hx-active-symbol">${html(x.symbol)}</div></td><td colspan="7" class="hx-data-unavailable">Public quote unavailable; no value guessed.</td></tr>`;const tc=x.trend?.direction||'NEUTRAL',tcls=tc==='BULLISH'?'green':tc==='BEARISH'?'red':'yellow',rvcls=Number.isFinite(x.rv)&&x.rv>=1.2?'hx-relvol-hot':Number.isFinite(x.rv)&&x.rv<.7?'hx-relvol-low':'',ba=Number.isFinite(x.bid)&&Number.isFinite(x.ask)?`${x.bid.toFixed(2)} / ${x.ask.toFixed(2)}`:'—';return `<tr class="hx-active-row" data-symbol="${html(x.symbol)}" title="Analyze ${html(x.symbol)}"><td><div class="hx-active-symbol">${html(x.symbol)}</div><div class="hx-active-subrow">click to analyze</div></td><td>${fmtPrice(x.price)}</td><td class="${clsMove(x.chg)}"><b>${fmtPct(x.chg)}</b></td><td class="${tcls}"><b>${html(tc)}</b><div class="hx-active-subrow">${x.trend?Math.round(x.trend.confidence||0)+'% strength':'—'}</div></td><td class="${rvcls}">${Number.isFinite(x.rv)?x.rv.toFixed(2)+'×':'—'}</td><td class="hx-bidask">${ba}</td><td><span class="hx-session-chip ${x.sessionCls}">${html(x.session)}</span></td><td>${fmtTime(x.stamp)}</td></tr>`;}).join('');lastAt=Date.now();if(status){const ok=rows.filter(r=>r.status==='fulfilled').length;status.textContent=`${ok}/${list.length} loaded • ${new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})}`;}window.renderMyStockWatch?.(good);body?.querySelectorAll('.hx-active-row').forEach(tr=>tr.addEventListener('click',()=>{const sym=tr.dataset.symbol;if(!sym)return;const m=$('mockTickerInput'),legacy=$('ticker');if(m)m.value=sym;if(legacy)legacy.value=sym;if(typeof mockAnalyze==='function')mockAnalyze();}));}catch(e){if(status)status.textContent='Active quote refresh unavailable';if(body)body.innerHTML='<tr><td colspan="8" class="hx-data-unavailable">Public watchlist data could not be loaded. No values were guessed.</td></tr>';}finally{busy=false;if(pendingRefresh){pendingRefresh=false;setTimeout(()=>window.refreshActiveStocks?.(true),0);}}};
+  window.refreshActiveStocks=async function(force=false){if(busy){if(force)pendingRefresh=true;return;}if(!force&&Date.now()-lastAt<45000)return;busy=true;const status=$('hxActiveStatus'),body=$('hxActiveStockRows'),list=getList();if(status)status.textContent=`Refreshing ${list.length} symbols…`;if(force){window.hxActiveStockData=list.map(symbol=>({symbol,loading:true})).sort((a,b)=>window.hxWatchRank(a.symbol)-window.hxWatchRank(b.symbol));window.renderMyStockWatch?.(window.hxActiveStockData);}if(body&&(force||!body.children.length))body.innerHTML=list.slice().sort((a,b)=>window.hxWatchRank(a)-window.hxWatchRank(b)).map(symbol=>`<tr class="hx-active-row" data-symbol="${html(symbol)}"><td><div class="hx-active-symbol">${html(symbol)}</div></td><td colspan="7" class="tiny">Refreshing…</td></tr>${planRow(symbol)}`).join('');try{const rows=await Promise.allSettled(list.map(one));const good=[];rows.forEach((r,i)=>{if(r.status==='fulfilled')good.push(r.value);else good.push({symbol:list[i],error:true});});good.sort((a,b)=>window.hxWatchRank(a.symbol)-window.hxWatchRank(b.symbol));window.hxActiveStockData=good;window.renderMyStockWatch?.(good);if(body)body.innerHTML=good.map(x=>{if(x.error)return `<tr class="hx-active-row" data-symbol="${html(x.symbol)}"><td><div class="hx-active-symbol">${html(x.symbol)}</div></td><td colspan="7" class="hx-data-unavailable">Public quote unavailable; no value guessed.</td></tr>${planRow(x.symbol)}`;const tc=x.trend?.direction||'NEUTRAL',tcls=tc==='BULLISH'?'green':tc==='BEARISH'?'red':'yellow',rvcls=Number.isFinite(x.rv)&&x.rv>=1.2?'hx-relvol-hot':Number.isFinite(x.rv)&&x.rv<.7?'hx-relvol-low':'',ba=Number.isFinite(x.bid)&&Number.isFinite(x.ask)?`${x.bid.toFixed(2)} / ${x.ask.toFixed(2)}`:'—';return `<tr class="hx-active-row" data-symbol="${html(x.symbol)}" title="Analyze ${html(x.symbol)}"><td><div class="hx-active-symbol">${html(x.symbol)}</div><div class="hx-active-subrow">click to analyze</div></td><td>${fmtPrice(x.price)}</td><td class="${clsMove(x.chg)}"><b>${fmtPct(x.chg)}</b></td><td class="${tcls}"><b>${html(tc)}</b><div class="hx-active-subrow">${x.trend?Math.round(x.trend.confidence||0)+'% strength':'—'}</div></td><td class="${rvcls}">${Number.isFinite(x.rv)?x.rv.toFixed(2)+'×':'—'}</td><td class="hx-bidask">${ba}</td><td><span class="hx-session-chip ${x.sessionCls}">${html(x.session)}</span></td><td>${fmtTime(x.stamp)}</td></tr>${planRow(x.symbol)}`;}).join('');lastAt=Date.now();if(status){const ok=rows.filter(r=>r.status==='fulfilled').length;status.textContent=`${ok}/${list.length} loaded • ranked plan ${WATCH_PLAN_DATE} • ${new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})}`;}window.renderMyStockWatch?.(good);body?.querySelectorAll('.hx-active-row').forEach(tr=>tr.addEventListener('click',()=>{const sym=tr.dataset.symbol;if(!sym)return;const m=$('mockTickerInput'),legacy=$('ticker');if(m)m.value=sym;if(legacy)legacy.value=sym;if(typeof mockAnalyze==='function')mockAnalyze();}));}catch(e){if(status)status.textContent='Active quote refresh unavailable';if(body)body.innerHTML='<tr><td colspan="8" class="hx-data-unavailable">Public watchlist data could not be loaded. No values were guessed.</td></tr>';}finally{busy=false;if(pendingRefresh){pendingRefresh=false;setTimeout(()=>window.refreshActiveStocks?.(true),0);}}};
   window.openWheelMenu=function(id,btn){const drawer=$('hxWheelDrawer'),title=$('hxWheelTitle');document.querySelectorAll('.hx-wheel-pane').forEach(p=>p.open=false);document.querySelectorAll('.hx-wheel-btn').forEach(b=>b.classList.remove('active'));const pane=$(id);if(pane)pane.open=true;if(btn)btn.classList.add('active');if(title)title.textContent=PANEL_TITLES[id]||'Halifax Menu';if(drawer)drawer.classList.add('active');};
   window.closeWheelMenus=function(){document.querySelectorAll('.hx-wheel-pane').forEach(p=>p.open=false);document.querySelectorAll('.hx-wheel-btn').forEach(b=>b.classList.remove('active'));const title=$('hxWheelTitle');if(title)title.textContent='Select a menu';};
   // Preserve calls from existing dashboard buttons while routing them into the wheel drawer.
@@ -5658,18 +5812,19 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now(
   function watchFmtTime(ts){try{return Number.isFinite(ts)?new Date(ts*1000).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}):'—'}catch(e){return '—'}}
   window.renderMyStockWatch=function(data){
     const out=$('hx23WatchRows'),status=$('hx23WatchStatus');
-    const list=Array.isArray(data)?data:(Array.isArray(window.hxActiveStockData)?window.hxActiveStockData:[]);
+    const list=(Array.isArray(data)?data:(Array.isArray(window.hxActiveStockData)?window.hxActiveStockData:[])).slice().sort((a,b)=>(window.hxWatchRank?.(a.symbol||a)||999)-(window.hxWatchRank?.(b.symbol||b)||999));
     updateMovers(list);
     if(!out)return;
-    if(status){const hidden=$('hxActiveStatus')?.textContent;status.textContent=hidden||`${list.length} symbols`;}
-    if(!list.length){const names=window.getActiveStocksList?.()||[];out.innerHTML=(names.length?names:[{symbol:'—'}]).map(x=>`<tr><td><span class="hx23-watch-symbol">${esc(x.symbol||x)}</span></td><td colspan="7" class="tiny">Waiting for public quote…</td></tr>`).join('');return;}
+    if(status){const hidden=$('hxActiveStatus')?.textContent;status.textContent=hidden||`${list.length} symbols • ranked plan Tue Sep 8`;}
+    const drawerPlanRow=symbol=>{const markup=window.hxWatchPlanMarkup?.(symbol)||'';return markup?`<tr class="hx-plan-row"><td colspan="8">${markup}</td></tr>`:'';};
+    if(!list.length){const names=(window.getActiveStocksList?.()||[]).slice().sort((a,b)=>(window.hxWatchRank?.(a)||999)-(window.hxWatchRank?.(b)||999));out.innerHTML=(names.length?names:[{symbol:'—'}]).map(x=>{const sym=x.symbol||x;return `<tr><td><span class="hx23-watch-symbol">${esc(sym)}</span></td><td colspan="7" class="tiny">Waiting for public quote…</td></tr>${drawerPlanRow(sym)}`;}).join('');return;}
     out.innerHTML=list.map(x=>{
-      if(x.loading)return `<tr><td><span class="hx23-watch-symbol">${esc(x.symbol)}</span></td><td colspan="7" class="tiny">Refreshing…</td></tr>`;
-      if(x.error)return `<tr data-watch-symbol="${esc(x.symbol)}"><td><span class="hx23-watch-symbol">${esc(x.symbol)}</span></td><td colspan="7" class="red">Public quote unavailable; no value guessed.</td></tr>`;
+      if(x.loading)return `<tr><td><span class="hx23-watch-symbol">${esc(x.symbol)}</span></td><td colspan="7" class="tiny">Refreshing…</td></tr>${drawerPlanRow(x.symbol)}`;
+      if(x.error)return `<tr data-watch-symbol="${esc(x.symbol)}"><td><span class="hx23-watch-symbol">${esc(x.symbol)}</span></td><td colspan="7" class="red">Public quote unavailable; no value guessed.</td></tr>${drawerPlanRow(x.symbol)}`;
       const tc=x.trend?.direction||'NEUTRAL',tcls=tc==='BULLISH'?'green':tc==='BEARISH'?'red':'yellow',chgcls=Number(x.chg)>0?'green':Number(x.chg)<0?'red':'yellow';
       const ba=Number.isFinite(x.bid)&&Number.isFinite(x.ask)?`${x.bid.toFixed(2)} / ${x.ask.toFixed(2)}`:'—';
       const strength=x.trend?`${Math.round(x.trend.confidence||0)}%`:'—';
-      return `<tr data-watch-symbol="${esc(x.symbol)}" title="Analyze ${esc(x.symbol)}"><td><span class="hx23-watch-symbol">${esc(x.symbol)}</span><div class="hx23-watch-sub">click to analyze</div></td><td>${watchFmtPrice(x.price)}</td><td class="${chgcls}"><b>${watchFmtPct(x.chg)}</b></td><td class="${tcls}"><b>${esc(tc)}</b><div class="hx23-watch-sub">${esc(strength)} strength</div></td><td>${Number.isFinite(x.rv)?x.rv.toFixed(2)+'×':'—'}</td><td>${esc(ba)}</td><td><span class="${x.sessionCls||'yellow'}">${esc(x.session||'—')}</span></td><td>${watchFmtTime(x.stamp)}</td></tr>`;
+      return `<tr data-watch-symbol="${esc(x.symbol)}" title="Analyze ${esc(x.symbol)}"><td><span class="hx23-watch-symbol">${esc(x.symbol)}</span><div class="hx23-watch-sub">click to analyze</div></td><td>${watchFmtPrice(x.price)}</td><td class="${chgcls}"><b>${watchFmtPct(x.chg)}</b></td><td class="${tcls}"><b>${esc(tc)}</b><div class="hx23-watch-sub">${esc(strength)} strength</div></td><td>${Number.isFinite(x.rv)?x.rv.toFixed(2)+'×':'—'}</td><td>${esc(ba)}</td><td><span class="${x.sessionCls||'yellow'}">${esc(x.session||'—')}</span></td><td>${watchFmtTime(x.stamp)}</td></tr>${drawerPlanRow(x.symbol)}`;
     }).join('');
     out.querySelectorAll('tr[data-watch-symbol]').forEach(tr=>tr.onclick=()=>{const sym=tr.dataset.watchSymbol;if(!sym)return;const inp=$('hx23TickerInput');if(inp)inp.value=sym;window.hx23CloseMenu?.();window.hx23Analyze?.(sym);});
   };
@@ -5723,12 +5878,14 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now(
     const ticker=String($('hx23TickerInput')?.value||$('hx23ChartTicker')?.textContent||'').trim().toUpperCase();if(ticker)window.hx23LoadChart?.(ticker,nextTf);
   };
   function syncVisibleStyle(){const style=String($('style')?.value||'swing').toLowerCase();document.querySelectorAll('.hx23-style-btn').forEach(b=>b.classList.toggle('active',b.dataset.style===style));const labels={scalp:'Scalp',day:'Day',swing:'Swing',position:'Position'};set('hx23AiTimeframe',labels[style]||'Swing');}
-  function targetFactorHTML(a,t,price){const factors=[],fe=a?.fundamentalEventContext,er=a?.macroContext?.marketEnvironment?.eventRisk,op=a?.optionsContext,fc=a?.federalContractContext,nr=a?.macroContext?.newsRisk,cp=a?.calibratedProjection;if(cp?.available){factors.push(`<div class="hx23-target-factor ${a?.direction==='WAIT'?'yellow':cp.pT2>=.60?'green':cp.pT2<=.40?'red':'blue'}"><b>Calibrated history:</b> P(T2 before stop) ${projectionPct(cp.pT2)} • P(T1) ${projectionPct(cp.pT1)} • P(T3) ${projectionPct(cp.pT3)} • ${cp.samples} comparable non-overlapping setups • ${cp.quality} calibration quality.</div>`);}const news=[...document.querySelectorAll('#newsOutput .news-item .news-title')].map(n=>n.textContent.trim()).filter(Boolean).slice(0,2);if(news.length){const cls=(nr?.score||0)<0?'red':(nr?.score||0)>0?'green':'blue',scan=nr?` Headline-risk scan ${nr.score>=0?'+':''}${nr.score}.`:'';factors.push(`<div class="hx23-target-factor ${cls}"><b>News:</b> ${esc(news.join(' | '))}.${esc(scan)} Recheck the target if the underlying facts materially change the thesis.</div>`);}else factors.push('<div class="hx23-target-factor yellow"><b>News:</b> No verified ticker headline is loaded yet; Halifax does not invent a catalyst.</div>');if(fe?.available){const cls=['CRITICAL','HIGH'].includes(fe.earningsRisk)?'red':['ELEVATED','WATCH'].includes(fe.earningsRisk)?'yellow':'green',days=Number.isFinite(fe.daysToEarnings)&&fe.daysToEarnings>=0?` • ${fe.daysToEarnings}d away`:'';factors.push(`<div class="hx23-target-factor ${cls}"><b>Earnings:</b> ${esc(fe.earningsRisk||'NONE')}${days} • planned risk ${Math.round((fe.riskMultiplier??1)*100)}% of normal. Earnings can invalidate a pre-event target; re-run after the release.</div>`);}if(er?.available){const nx=er.next?.name?` • ${esc(er.next.name)}`:'';factors.push(`<div class="hx23-target-factor ${er.risk==='HIGH'?'red':er.risk==='ELEVATED'||er.risk==='WATCH'?'yellow':'blue'}"><b>Macro event:</b> ${esc(er.risk||'NORMAL')}${nx} • risk multiplier ${Math.round((er.riskMultiplier??1)*100)}%. A surprise can change volatility and target reach.</div>`);}if(op?.available){const move=Number.isFinite(op.pricedMove)?` • options-priced move ±$${op.pricedMove.toFixed(2)}`:'';factors.push(`<div class="hx23-target-factor blue"><b>Options:</b> ${esc(op.direction||'MIXED')} through ${esc(op.expiryText||op.timeframe||'selected expiry')}${move}. Compare the technical target with the options-implied move; options remain confirmation-only.</div>`);}if(fc?.available&&fc.rows?.length){factors.push(`<div class="hx23-target-factor green"><b>Federal catalyst:</b> ${fc.rows.length} matched new award${fc.rows.length===1?'':'s'} loaded. This may affect expectations, but award amount is not assumed to be immediate revenue.</div>`);}const target=Number.isFinite(t?.t2)?t.t2:Number.isFinite(t?.t1)?t.t1:null;if(Number.isFinite(price)&&Number.isFinite(target)&&price>0){const dist=100*(target/price-1);factors.unshift(`<div class="hx23-target-factor ${Math.abs(dist)>12?'yellow':'blue'}"><b>Current target gap:</b> ${dist>=0?'+':''}${dist.toFixed(1)}% from the current analyzed price. A material price move can change ATR/structure and therefore the next calculated target.</div>`);}return factors.slice(0,6).join('');}
+  function targetFactorHTML(a,t,price){const factors=[],fe=a?.fundamentalEventContext,er=a?.macroContext?.marketEnvironment?.eventRisk,op=a?.optionsContext,fc=a?.federalContractContext,nr=a?.macroContext?.newsRisk,cp=a?.calibratedProjection;if(cp?.available){const t1px=Number.isFinite(t?.t1)?'$'+t.t1.toFixed(2):'—',t2px=Number.isFinite(t?.t2)?'$'+t.t2.toFixed(2):'—',t3px=Number.isFinite(t?.t3)?'$'+t.t3.toFixed(2):'—';factors.push(`<div class="hx23-target-factor ${a?.direction==='WAIT'?'yellow':cp.pT2>=.60?'green':cp.pT2<=.40?'red':'blue'}"><b>Calibrated history:</b> T1 ${t1px} → ${projectionPct(cp.pT1)} • T2 ${t2px} → ${projectionPct(cp.pT2)} • T3 ${t3px} → ${projectionPct(cp.pT3)} • ${cp.samples} comparable non-overlapping setups • ${cp.quality} calibration quality.</div>`);}const news=[...document.querySelectorAll('#newsOutput .news-item .news-title')].map(n=>n.textContent.trim()).filter(Boolean).slice(0,2);if(news.length){const cls=(nr?.score||0)<0?'red':(nr?.score||0)>0?'green':'blue',scan=nr?` Headline-risk scan ${nr.score>=0?'+':''}${nr.score}.`:'';factors.push(`<div class="hx23-target-factor ${cls}"><b>News:</b> ${esc(news.join(' | '))}.${esc(scan)} Recheck the target if the underlying facts materially change the thesis.</div>`);}else factors.push('<div class="hx23-target-factor yellow"><b>News:</b> No verified ticker headline is loaded yet; Halifax does not invent a catalyst.</div>');if(fe?.available){const cls=['CRITICAL','HIGH'].includes(fe.earningsRisk)?'red':['ELEVATED','WATCH'].includes(fe.earningsRisk)?'yellow':'green',days=Number.isFinite(fe.daysToEarnings)&&fe.daysToEarnings>=0?` • ${fe.daysToEarnings}d away`:'';factors.push(`<div class="hx23-target-factor ${cls}"><b>Earnings:</b> ${esc(fe.earningsRisk||'NONE')}${days} • planned risk ${Math.round((fe.riskMultiplier??1)*100)}% of normal. Earnings can invalidate a pre-event target; re-run after the release.</div>`);}if(er?.available){const nx=er.next?.name?` • ${esc(er.next.name)}`:'';factors.push(`<div class="hx23-target-factor ${er.risk==='HIGH'?'red':er.risk==='ELEVATED'||er.risk==='WATCH'?'yellow':'blue'}"><b>Macro event:</b> ${esc(er.risk||'NORMAL')}${nx} • risk multiplier ${Math.round((er.riskMultiplier??1)*100)}%. A surprise can change volatility and target reach.</div>`);}if(op?.available){const move=Number.isFinite(op.pricedMove)?` • options-priced move ±$${op.pricedMove.toFixed(2)}`:'';factors.push(`<div class="hx23-target-factor blue"><b>Options:</b> ${esc(op.direction||'MIXED')} through ${esc(op.expiryText||op.timeframe||'selected expiry')}${move}. Compare the technical target with the options-implied move; options remain confirmation-only.</div>`);}if(fc?.available&&fc.rows?.length){factors.push(`<div class="hx23-target-factor green"><b>Federal catalyst:</b> ${fc.rows.length} matched new award${fc.rows.length===1?'':'s'} loaded. This may affect expectations, but award amount is not assumed to be immediate revenue.</div>`);}const target=Number.isFinite(t?.t2)?t.t2:Number.isFinite(t?.t1)?t.t1:null;if(Number.isFinite(price)&&Number.isFinite(target)&&price>0){const dist=100*(target/price-1);factors.unshift(`<div class="hx23-target-factor ${Math.abs(dist)>12?'yellow':'blue'}"><b>Current target gap:</b> ${dist>=0?'+':''}${dist.toFixed(1)}% from the current analyzed price. A material price move can change ATR/structure and therefore the next calculated target.</div>`);}return factors.slice(0,6).join('');}
   function updateAnalysis(a,t){
     if(!a||!t)return;const d=a.primary||{},pending=String(window.hx23PendingTicker||'').toUpperCase();if(pending&&String(d.ticker||'').toUpperCase()!==pending)return;if(pending&&String(d.ticker||'').toUpperCase()===pending)window.hx23PendingTicker='';const q=a.liveQuoteContext||{},price=Number.isFinite(q.price)?q.price:d.price,chg=Number.isFinite(q.changePct)?q.changePct:d.dayChangePct,dir=a.direction||'WAIT',score=Math.round(a.score||0),cp=a.calibratedProjection,calP=dir!=='WAIT'&&cp?.available&&Number.isFinite(cp.pT2)?Math.round(cp.pT2*100):null,m=a.macroContext||{};
     set('hx23AiTicker',d.ticker||'—');set('hx23AiCompany',$('mkCompany')?.textContent||d.ticker||'—');set('hx23AiPrice',Number.isFinite(price)?'$'+price.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):'—');set('hx23AiMove',Number.isFinite(chg)?`${chg>=0?'+':''}${chg.toFixed(2)}%`:'—',chg>0?'green':chg<0?'red':'yellow');
     set('hx23AiScore',`${score>=0?'+':''}${score}`,dir==='LONG'?'green':dir==='SHORT'?'red':'yellow');set('hx23AiDirection',dir,dir==='LONG'?'green':dir==='SHORT'?'red':'yellow');set('hx23AiConfidence',calP==null?'N/A':calP+'%',calP==null?'yellow':calP>=60?'green':calP<=40?'red':'yellow');set('hx23AiTrend',m.sectorTrend||m.spyTrend||'—',String(m.sectorTrend||m.spyTrend).includes('BULL')?'green':String(m.sectorTrend||m.spyTrend).includes('BEAR')?'red':'yellow');set('hx23AiRisk',m.riskLevel||'—',m.riskLevel==='HIGH'?'red':m.riskLevel==='ELEVATED'?'yellow':'green');
     set('hx23Entry',Number.isFinite(t.entryLow)&&Number.isFinite(t.entryHigh)?`$${t.entryLow.toFixed(2)} – $${t.entryHigh.toFixed(2)}`:'—','green');set('hx23Target',Number.isFinite(t.t2)?'$'+t.t2.toFixed(2):Number.isFinite(t.t1)?'$'+t.t1.toFixed(2):'—','green');set('hx23Stop',Number.isFinite(t.stop)?'$'+t.stop.toFixed(2):'—','red');
+    set('hx23T1Price',Number.isFinite(t.t1)?'$'+t.t1.toFixed(2):'—','green');set('hx23T2Price',Number.isFinite(t.t2)?'$'+t.t2.toFixed(2):'—','green');set('hx23T3Price',Number.isFinite(t.t3)?'$'+t.t3.toFixed(2):'—','green');
+    const p1=cp?.available&&Number.isFinite(cp.pT1)?Math.round(cp.pT1*100):null,p2=cp?.available&&Number.isFinite(cp.pT2)?Math.round(cp.pT2*100):null,p3=cp?.available&&Number.isFinite(cp.pT3)?Math.round(cp.pT3*100):null;set('hx23T1Prob',p1==null?'P: N/A':`P: ${p1}%`,p1==null?'yellow':p1>=60?'green':p1<=40?'red':'yellow');set('hx23T2Prob',p2==null?'P: N/A':`P: ${p2}%`,p2==null?'yellow':p2>=60?'green':p2<=40?'red':'yellow');set('hx23T3Prob',p3==null?'P: N/A':`P: ${p3}%`,p3==null?'yellow':p3>=50?'green':p3<=25?'red':'yellow');
     set('hx23ChartTicker',d.ticker||'—');set('hx23ChartName',$('mkCompany')?.textContent||'');set('hx23ChartPrice',Number.isFinite(price)?price.toFixed(2):'—');set('hx23ChartMove',Number.isFinite(chg)?`${chg>=0?'+':''}${chg.toFixed(2)}%`:'—',chg>0?'green':chg<0?'red':'yellow');set('hx23QuoteTime',$('mkQuoteTime')?.textContent||'updated');
     const reasons=(a.reasons||[]).filter(Boolean).slice(0,2).join(' ');$('hx23Summary').textContent=(reasons||'No verified summary returned.')+' Target levels should be rechecked when a material catalyst or price move changes the model inputs.';const tf=$('hx23TargetFactors');if(tf)tf.innerHTML=targetFactorHTML(a,t,price);
     const ring=$('hx23ScoreRing');if(ring){ring.style.setProperty('--ring',dir==='LONG'?'#16d75f':dir==='SHORT'?'#ff3b43':'#f6c344');}
@@ -5956,7 +6113,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now(
   const menuMap={technical:['Technical Evidence','mockTechnicalBody'],macro:['Macro & Market Data','mockMacro'],government:['Government Intelligence','mockGovernmentBody'],options:['Options & Derivatives','mockOptionsBody'],flow:['Smart Money Flow','mockSmartBody'],fund:['Fundamentals','mockFundBody'],bear:['Bear / Inverse ETF Radar','sectorInverseRadar'],list:['My Stock Watch',null],news:['News & Insiders','hx23News'],events:['Upcoming Events','hx23Events'],moveclock:['Market Move Clock',null],leadlag:['Lead / Lag Scanner',null],ai:['AI Stock Analysis','hx23AiPanel']};
   window.hx23OpenMenu=function(key){
     const cfg=menuMap[key]||['Halifax Menu',null],drawer=$('hx23Drawer'),body=$('hx23DrawerBody');$('hx23DrawerTitle').textContent=cfg[0];drawer?.classList.toggle('wide',['list','technical','macro','government','options','flow','fund','bear','news','events','moveclock','leadlag','ai'].includes(key));let content='';
-    if(key==='list'){content=`<div class="hx23-drawer-card"><div class="hx23-drawer-title">My Stock Watch</div><div class="hx23-drawer-copy">Your editable Halifax watchlist. Quotes, change, trend, relative volume, bid/ask, session and update time refresh from the engine's public data feeds. Missing values stay blank rather than being guessed.</div><div class="hx23-watch-toolbar"><span class="hx23-watch-status" id="hx23WatchStatus">Loading watchlist…</span><div class="hx23-watch-actions"><button class="hx23-watch-btn primary" onclick="editActiveStocks()">EDIT MY STOCKS</button><button class="hx23-watch-btn" onclick="refreshActiveStocks(true)">↻ REFRESH</button></div></div><div class="hx23-watch-wrap"><table class="hx23-watch-table"><thead><tr><th>Symbol</th><th>Price</th><th>Chg %</th><th>Trend</th><th>RVol</th><th>Bid / Ask</th><th>Session</th><th>Updated</th></tr></thead><tbody id="hx23WatchRows"><tr><td colspan="8" class="tiny">Loading My Stock Watch…</td></tr></tbody></table></div><div class="hx23-watch-note">Click any row to close the wheel panel and analyze that symbol.</div></div>`;}
+    if(key==='list'){content=`<div class="hx23-drawer-card"><div class="hx23-drawer-title">My Stock Watch</div><div class="hx23-drawer-copy">Your ranked Halifax watchlist. Live quote fields refresh from public feeds; the Tue Sep 8 reference plan shows rank, bias, trigger, stop and T1/T2/T3 beneath each ticker. Missing live values stay blank rather than being guessed.</div><div class="hx23-watch-toolbar"><span class="hx23-watch-status" id="hx23WatchStatus">Loading watchlist…</span><div class="hx23-watch-actions"><button class="hx23-watch-btn primary" onclick="editActiveStocks()">EDIT MY STOCKS</button><button class="hx23-watch-btn" onclick="refreshActiveStocks(true)">↻ REFRESH</button></div></div><div class="hx23-watch-wrap"><table class="hx23-watch-table"><thead><tr><th>Symbol</th><th>Price</th><th>Chg %</th><th>Trend</th><th>RVol</th><th>Bid / Ask</th><th>Session</th><th>Updated</th></tr></thead><tbody id="hx23WatchRows"><tr><td colspan="8" class="tiny">Loading My Stock Watch…</td></tr></tbody></table></div><div class="hx23-watch-note">Rows are ranked by the Tue Sep 8 reference plan. Click a ticker row to analyze it with current Halifax data before placing a trade.</div></div>`;}
     else if(key==='moveclock'){content=`<div class="hx23-drawer-card"><div class="hx23-drawer-title">Market Move Clock • Central Time</div><div class="hx23-drawer-copy">${hx23MoveRowsHTML()}</div></div>`;}
     else if(key==='leadlag'){content=`<div class="hx23-drawer-card">${hx23LeadLagHTML()}</div>`;}
     else if(key==='options'){content=hx23OptionsDrawerHTML();}
@@ -5974,5 +6131,46 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now(
 })();
 </script>
 
+
+<script>
+// Halifax v24.9.1 Stable Data Gateway controls
+(()=>{
+  'use strict';
+  const KEY='halifaxDataGateway',DISABLED='__HALIFAX_GATEWAY_DISABLED__',AUTO='https://halifax-market-data-gateway-1cedricjames-1290.vercel.app/api';
+  function stored(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
+  function current(){const saved=stored();if(saved===DISABLED)return '';return String(window.HALIFAX_DATA_GATEWAY||(saved!==null?saved:AUTO)||'').trim().replace(/\/+$/,'');}
+  function paint(text,color){const b=document.getElementById('hxGatewayBtn');if(!b)return;b.textContent=text;b.style.background=color;}
+  function refreshBadge(){paint(current()?'DATA GATEWAY ON':'SET DATA GATEWAY',current()?'#166534':'#92400e');}
+  async function testAndPaint(showAlert=false){
+    if(!current()){paint('GATEWAY OFF','#92400e');if(showAlert)alert('Halifax data gateway is disabled. Public browser fallbacks will be used.');return false;}
+    paint('TESTING GATEWAY…','#1d4ed8');
+    const result=typeof window.hxTestGateway==='function'?await window.hxTestGateway(current()):{ok:false,error:'Gateway tester unavailable'};
+    if(result.ok){paint(`GATEWAY OK ${result.latencyMs}ms`,'#166534');if(showAlert)alert(`Data gateway is working.\n\n${current()}\nLatency: ${result.latencyMs} ms`);return true;}
+    paint('GATEWAY ERROR','#991b1b');if(showAlert)alert(`Data gateway test failed.\n\n${result.error||'Unknown error'}\n\nHalifax will still try its public fallbacks.`);return false;
+  }
+  window.testHalifaxDataGateway=()=>testAndPaint(true);
+  window.configureHalifaxDataGateway=function(){
+    const prior=current();
+    const value=prompt('Halifax Data Gateway URL\n\nPaste a Cloudflare Worker root URL (workers.dev) or a Vercel /api base.\nType AUTO to restore the built-in Vercel default.\nLeave blank to disable the gateway.',prior);
+    if(value===null)return;
+    const raw=String(value).trim();
+    if(/^auto$/i.test(raw)){try{localStorage.removeItem(KEY);}catch(e){}refreshBadge();testAndPaint(false);return;}
+    const clean=raw.replace(/\/+$/,'');
+    if(clean && !/^https:\/\//i.test(clean)){alert('Use an HTTPS gateway URL.');return;}
+    try{localStorage.setItem(KEY,clean||DISABLED);}catch(e){}
+    refreshBadge();
+    if(clean)testAndPaint(true);else alert('Data gateway disabled. Halifax will use public fallbacks.');
+    try{window.refresh24HourTape?.(true);}catch(e){}
+  };
+  function install(){
+    if(document.getElementById('hxGatewayBtn'))return;
+    const host=document.querySelector('.header-actions')||document.querySelector('.header')||document.body;
+    const b=document.createElement('button');b.type='button';b.id='hxGatewayBtn';b.className='btn-dark';b.style.cssText='font-size:10px;padding:8px 10px;border:1px solid #475569';b.onclick=window.configureHalifaxDataGateway;b.title='Click to configure the Halifax market-data gateway';host.appendChild(b);
+    const t=document.createElement('button');t.type='button';t.id='hxGatewayTestBtn';t.className='btn-dark';t.style.cssText='font-size:10px;padding:8px 10px;border:1px solid #475569';t.textContent='TEST DATA';t.onclick=window.testHalifaxDataGateway;t.title='Test the configured gateway with a live SPY Yahoo chart request';host.appendChild(t);
+    refreshBadge();setTimeout(()=>testAndPaint(false),900);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install);else install();
+})();
+</script>
 </body>
 </html>
